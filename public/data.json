@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-09T09:33:42.684Z",
+ "generatedAt": "2026-12-09T09:41:41.592Z",
  "hosting": "github",
  "checkEveryMin": 5,
  "repoUrl": "https://github.com/VisheshV5/a1-competitor-tracker",
@@ -33,18 +33,15 @@
    "focus": "",
    "isSelf": true,
    "headline": "Your business line, now AI-native. Your carrier, now AI-native.",
-   "title": "a1mobile — your business line, now AI-native",
-   "description": "One business line that answers every call and text, takes bookings and orders, sends quotes and follows up. The line, the data and the AI on a single bill.",
+   "title": "a1mobile - your business line, now AI-native",
+   "description": "One business line that answers every call and text, takes bookings and orders, and sends quotes. The line, the data and the AI on a single bill.",
    "startingPrice": "$99/mo",
    "facts": {
     "prices": [
      "$99/line",
      "$99/mo"
     ],
-    "integrations": [
-     "ChatGPT",
-     "Claude"
-    ],
+    "integrations": [],
     "industries": [
      "Cafes",
      "Fitness",
@@ -56,7 +53,6 @@
     "capabilities": [
      "24/7 answering",
      "Bookings & reservations",
-     "Call summaries",
      "Carrier / phone line",
      "Landline support",
      "Local numbers",
@@ -75,15 +71,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.a1mobile.com/",
-     "versions": 2,
+     "versions": 3,
      "firstSeen": "2026-10-01T17:23:01.457Z",
-     "lastChanged": "2026-11-04T13:33:43.305Z",
-     "lastChecked": "2026-11-09T09:33:38.486Z",
+     "lastChanged": "2026-12-09T09:38:37.791Z",
+     "lastChecked": "2026-12-09T09:38:16.646Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.486Z",
-      "blocks": 90,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:16.646Z",
+      "blocks": 85,
+      "changed": true
      }
     }
    ],
@@ -128,45 +124,45 @@
      "id": "home",
      "type": "homepage",
      "url": "https://hostie.ai/",
-     "versions": 27,
+     "versions": 28,
      "firstSeen": "2025-10-15T06:05:54.000Z",
-     "lastChanged": "2026-11-07T02:23:59.036Z",
-     "lastChecked": "2026-11-09T09:33:38.656Z",
+     "lastChanged": "2026-12-09T09:38:37.123Z",
+     "lastChecked": "2026-12-09T09:38:16.781Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.656Z",
-      "blocks": 67,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:16.781Z",
+      "blocks": 68,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://hostie.ai/pricing",
-     "versions": 314,
+     "versions": 315,
      "firstSeen": "2025-10-12T10:40:19.000Z",
-     "lastChanged": "2026-11-07T02:23:58.888Z",
-     "lastChecked": "2026-11-09T09:33:38.659Z",
+     "lastChanged": "2026-12-09T09:38:37.172Z",
+     "lastChecked": "2026-12-09T09:38:16.785Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.659Z",
-      "blocks": 92,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:16.785Z",
+      "blocks": 93,
+      "changed": true
      }
     },
     {
      "id": "features",
      "type": "product",
      "url": "https://hostie.ai/features",
-     "versions": 7,
+     "versions": 8,
      "firstSeen": "2025-10-12T10:59:58.000Z",
-     "lastChanged": "2026-11-04T13:33:43.285Z",
-     "lastChecked": "2026-11-09T09:33:38.668Z",
+     "lastChanged": "2026-12-09T09:38:37.135Z",
+     "lastChecked": "2026-12-09T09:38:16.800Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.668Z",
-      "blocks": 74,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:16.800Z",
+      "blocks": 75,
+      "changed": true
      }
     }
    ],
@@ -191,7 +187,9 @@
    "description": "Meet Superhost by Slang AI, the most natural voice AI for restaurants. Answer every call, book reservations and help guests 24/7 in 97 languages.",
    "startingPrice": null,
    "facts": {
-    "prices": [],
+    "prices": [
+     "$539/location"
+    ],
     "integrations": [
      "Google Business Profile",
      "OpenTable",
@@ -203,6 +201,7 @@
      "Enterprise",
      "Franchises",
      "Hotels",
+     "Legal",
      "Restaurants"
     ],
     "capabilities": [
@@ -219,7 +218,9 @@
      "Text / SMS",
      "Toll-free numbers",
      "Transcripts",
-     "Upselling"
+     "Unlimited minutes",
+     "Upselling",
+     "Waitlist"
     ],
     "languages": [
      "Spanish"
@@ -230,60 +231,60 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.slang.ai/",
-     "versions": 11,
+     "versions": 12,
      "firstSeen": "2025-10-06T04:52:44.000Z",
-     "lastChanged": "2026-10-05T10:58:30.917Z",
-     "lastChecked": "2026-11-09T09:33:38.959Z",
+     "lastChanged": "2026-12-09T09:38:57.401Z",
+     "lastChecked": "2026-12-09T09:38:37.125Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.959Z",
-      "blocks": 69,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:37.125Z",
+      "blocks": 158,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://www.slang.ai/pricing",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-10-06T03:33:47.000Z",
-     "lastChanged": "2026-11-04T13:34:03.764Z",
-     "lastChecked": "2026-11-09T09:33:38.964Z",
+     "lastChanged": "2026-12-09T09:38:57.388Z",
+     "lastChecked": "2026-12-09T09:38:37.136Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.964Z",
-      "blocks": 164,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:37.136Z",
+      "blocks": 168,
+      "changed": true
      }
     },
     {
      "id": "product",
      "type": "product",
      "url": "https://www.slang.ai/product",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-05T20:32:52.000Z",
-     "lastChanged": "2026-11-04T13:34:03.750Z",
-     "lastChecked": "2026-11-09T09:33:38.968Z",
+     "lastChanged": "2026-12-09T09:38:57.379Z",
+     "lastChecked": "2026-12-09T09:38:37.187Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.968Z",
-      "blocks": 52,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:37.187Z",
+      "blocks": 101,
+      "changed": true
      }
     },
     {
      "id": "integrations",
      "type": "integrations",
      "url": "https://www.slang.ai/integrations",
-     "versions": 3,
+     "versions": 4,
      "firstSeen": "2026-04-21T06:32:34.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:38.979Z",
+     "lastChanged": "2026-12-09T09:38:57.855Z",
+     "lastChecked": "2026-12-09T09:38:37.791Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:38.979Z",
-      "blocks": 16,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:37.791Z",
+      "blocks": 73,
+      "changed": true
      }
     }
    ],
@@ -294,7 +295,8 @@
     "SOC 2",
     "Toll-free numbers",
     "Transcripts",
-    "Upselling"
+    "Upselling",
+    "Waitlist"
    ]
   },
   {
@@ -304,7 +306,7 @@
    "url": "https://loman.ai/",
    "focus": "24/7 restaurant phone answering with POS ordering (Toast, Square, Clover…)",
    "isSelf": false,
-   "headline": "The #1 AI Phone Answering System for Restaurants",
+   "headline": "Your Restaurants 24/7 AI Phone Agent",
    "title": "24/7 AI Phone Answering for Restaurants | Loman AI",
    "description": "Loman is the 24/7 AI phone answering solution built for restaurants. Never miss a call, order, or reservation again. Boost revenue, cut labor costs, and deliver faster customer service.",
    "startingPrice": null,
@@ -348,15 +350,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://loman.ai/",
-     "versions": 11,
+     "versions": 12,
      "firstSeen": "2025-10-10T15:50:29.000Z",
-     "lastChanged": "2026-11-06T02:36:08.898Z",
-     "lastChecked": "2026-11-09T09:33:39.304Z",
+     "lastChanged": "2026-12-09T09:39:17.518Z",
+     "lastChecked": "2026-12-09T09:38:57.380Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.304Z",
-      "blocks": 118,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:57.380Z",
+      "blocks": 119,
+      "changed": true
      }
     },
     {
@@ -366,10 +368,10 @@
      "versions": 8,
      "firstSeen": "2025-10-18T19:45:46.000Z",
      "lastChanged": "2026-10-02T16:44:33.854Z",
-     "lastChecked": "2026-11-09T09:33:39.310Z",
+     "lastChecked": "2026-12-09T09:38:57.389Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.310Z",
+      "checkedAt": "2026-12-09T09:38:57.389Z",
       "blocks": 50,
       "changed": false
      }
@@ -391,9 +393,9 @@
    "url": "https://maple.inc/",
    "focus": "Voice AI that answers calls and takes orders for restaurants",
    "isSelf": false,
-   "headline": "24/7 AI Voice for Restaurants",
-   "title": "Maple | Voice AI That Answers Calls & Takes Orders for Restaurants",
-   "description": "Let Maple’s Voice AI answer calls, take orders, and book reservations 24/7, so your restaurant never misses a customer and your staff stays focused on service.",
+   "headline": "AI Phone Answering for Restaurants",
+   "title": "AI Phone Answering & Ordering for Restaurants | Maple",
+   "description": "AI answering service for restaurants: Maple answers every call 24/7, takes orders into your POS with 99.8% order accuracy and books tables. From $85 a month, billed yearly.",
    "startingPrice": "$85/mo",
    "facts": {
     "prices": [
@@ -405,6 +407,8 @@
      "$85/mo"
     ],
     "integrations": [
+     "ChatGPT",
+     "Claude",
      "Clover",
      "DoorDash",
      "Lightspeed",
@@ -413,9 +417,11 @@
      "Shift4",
      "SpotOn",
      "Square",
+     "Stripe",
      "Toast"
     ],
     "industries": [
+     "Accounting",
      "Catering",
      "Enterprise",
      "Franchises",
@@ -425,10 +431,15 @@
      "24/7 answering",
      "Analytics",
      "Bookings & reservations",
+     "CRM / contacts",
+     "Call recording",
      "Call transfer",
      "Carrier / phone line",
      "Custom / cloned voice",
+     "Landline support",
+     "MCP server",
      "Multilingual",
+     "Number porting",
      "Public API",
      "Quotes & estimates",
      "Takeout & ordering",
@@ -438,6 +449,7 @@
     ],
     "languages": [
      "Chinese",
+     "Hindi",
      "Spanish"
     ]
    },
@@ -446,82 +458,84 @@
      "id": "home",
      "type": "homepage",
      "url": "https://maple.inc/",
-     "versions": 40,
+     "versions": 41,
      "firstSeen": "2025-11-15T07:30:13.000Z",
-     "lastChanged": "2026-11-08T19:36:01.891Z",
-     "lastChecked": "2026-11-09T09:33:39.314Z",
+     "lastChanged": "2026-12-09T09:39:17.844Z",
+     "lastChecked": "2026-12-09T09:38:57.402Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.314Z",
-      "blocks": 99,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:57.402Z",
+      "blocks": 223,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://maple.inc/pricing",
-     "versions": 5,
+     "versions": 6,
      "firstSeen": "2025-12-20T09:53:58.000Z",
-     "lastChanged": "2026-11-04T13:34:03.904Z",
-     "lastChecked": "2026-11-09T09:33:39.332Z",
+     "lastChanged": "2026-12-09T09:39:17.877Z",
+     "lastChecked": "2026-12-09T09:38:57.458Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.332Z",
-      "blocks": 68,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:57.458Z",
+      "blocks": 194,
+      "changed": true
      }
     },
     {
      "id": "product",
      "type": "product",
      "url": "https://maple.inc/product",
-     "versions": 5,
+     "versions": 6,
      "firstSeen": "2025-12-24T09:11:59.000Z",
-     "lastChanged": "2026-11-04T13:34:23.910Z",
-     "lastChecked": "2026-11-09T09:33:39.409Z",
+     "lastChanged": "2026-12-09T09:39:17.958Z",
+     "lastChecked": "2026-12-09T09:38:57.856Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.409Z",
-      "blocks": 60,
-      "changed": false
+      "checkedAt": "2026-12-09T09:38:57.856Z",
+      "blocks": 174,
+      "changed": true
      }
     },
     {
      "id": "integrations",
      "type": "integrations",
      "url": "https://maple.inc/integrations",
-     "versions": 5,
+     "versions": 6,
      "firstSeen": "2025-12-20T08:27:32.000Z",
-     "lastChanged": "2026-11-04T13:34:23.904Z",
-     "lastChecked": "2026-11-09T09:33:39.414Z",
+     "lastChanged": "2026-12-09T09:39:37.673Z",
+     "lastChecked": "2026-12-09T09:39:17.518Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.414Z",
-      "blocks": 70,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:17.518Z",
+      "blocks": 168,
+      "changed": true
      }
     },
     {
      "id": "docs",
      "type": "docs",
      "url": "https://docs.maple.inc/",
-     "versions": 6,
+     "versions": 7,
      "firstSeen": "2025-12-19T08:24:44.000Z",
-     "lastChanged": "2026-11-09T06:26:33.748Z",
-     "lastChecked": "2026-11-09T09:33:39.467Z",
+     "lastChanged": "2026-12-09T09:39:38.272Z",
+     "lastChecked": "2026-12-09T09:39:17.847Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.467Z",
+      "checkedAt": "2026-12-09T09:39:17.847Z",
       "blocks": 37,
-      "changed": false
+      "changed": true
      }
     }
    ],
    "gaps": [
     "Analytics",
+    "CRM / contacts",
     "Call transfer",
     "Custom / cloned voice",
+    "MCP server",
     "Multilingual",
     "Public API",
     "Upselling"
@@ -568,15 +582,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://voiceplug.ai/",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-16T08:58:34.000Z",
-     "lastChanged": "2026-11-04T13:34:23.991Z",
-     "lastChecked": "2026-11-09T09:33:39.470Z",
+     "lastChanged": "2026-12-09T09:39:38.297Z",
+     "lastChecked": "2026-12-09T09:39:17.877Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.470Z",
+      "checkedAt": "2026-12-09T09:39:17.877Z",
       "blocks": 242,
-      "changed": false
+      "changed": true
      }
     }
    ],
@@ -673,60 +687,60 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.quo.com/",
-     "versions": 15,
+     "versions": 16,
      "firstSeen": "2025-10-16T04:09:05.000Z",
-     "lastChanged": "2026-11-05T04:07:38.419Z",
-     "lastChecked": "2026-11-09T09:33:39.489Z",
+     "lastChanged": "2026-12-09T09:39:38.141Z",
+     "lastChecked": "2026-12-09T09:39:17.959Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.489Z",
-      "blocks": 116,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:17.959Z",
+      "blocks": 115,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://www.quo.com/pricing",
-     "versions": 14,
+     "versions": 15,
      "firstSeen": "2025-10-29T09:01:28.000Z",
-     "lastChanged": "2026-11-04T13:34:44.118Z",
-     "lastChecked": "2026-11-09T09:33:39.491Z",
+     "lastChanged": "2026-12-09T09:39:57.817Z",
+     "lastChecked": "2026-12-09T09:39:37.673Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.491Z",
-      "blocks": 281,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:37.673Z",
+      "blocks": 301,
+      "changed": true
      }
     },
     {
      "id": "sona",
      "type": "product",
      "url": "https://www.quo.com/sona",
-     "versions": 12,
+     "versions": 13,
      "firstSeen": "2025-10-26T06:39:44.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:39.677Z",
+     "lastChanged": "2026-12-09T09:39:58.359Z",
+     "lastChecked": "2026-12-09T09:39:38.142Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.677Z",
-      "blocks": 138,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:38.142Z",
+      "blocks": 157,
+      "changed": true
      }
     },
     {
      "id": "integrations",
      "type": "integrations",
      "url": "https://www.quo.com/integrations",
-     "versions": 11,
+     "versions": 12,
      "firstSeen": "2025-10-29T05:48:07.000Z",
-     "lastChanged": "2026-11-05T14:05:11.490Z",
-     "lastChecked": "2026-11-09T09:33:39.682Z",
+     "lastChanged": "2026-12-09T09:39:58.523Z",
+     "lastChecked": "2026-12-09T09:39:38.272Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.682Z",
-      "blocks": 128,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:38.272Z",
+      "blocks": 134,
+      "changed": true
      }
     }
    ],
@@ -760,7 +774,6 @@
    "startingPrice": "$32/mo",
    "facts": {
     "prices": [
-     "$10/seat",
      "$100/seat",
      "$32/mo",
      "$32/seat",
@@ -774,6 +787,7 @@
      "Calendly",
      "ChatGPT",
      "Claude",
+     "Clio",
      "Gmail",
      "Gong",
      "Google Calendar",
@@ -790,10 +804,14 @@
      "Shopify",
      "Slack",
      "Zapier",
+     "Zendesk",
      "Zoho"
     ],
     "industries": [
+     "Dental",
+     "Enterprise",
      "Home services",
+     "Insurance",
      "Legal",
      "Medical",
      "Real estate",
@@ -814,6 +832,7 @@
      "HIPAA",
      "IVR / phone tree",
      "Lead qualification",
+     "Local numbers",
      "MCP server",
      "Message taking",
      "Mobile app",
@@ -821,6 +840,7 @@
      "Outbound calls",
      "Public API",
      "Quotes & estimates",
+     "Shared inbox / team",
      "Text / SMS",
      "Transcripts",
      "Web chat widget",
@@ -836,75 +856,75 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.withallo.com/",
-     "versions": 14,
+     "versions": 15,
      "firstSeen": "2025-10-14T07:43:36.000Z",
-     "lastChanged": "2026-11-04T13:34:44.698Z",
-     "lastChecked": "2026-11-09T09:33:39.716Z",
+     "lastChanged": "2026-12-09T09:39:58.741Z",
+     "lastChecked": "2026-12-09T09:39:38.298Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.716Z",
-      "blocks": 171,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:38.298Z",
+      "blocks": 172,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://www.withallo.com/pricing",
-     "versions": 35,
+     "versions": 36,
      "firstSeen": "2025-11-16T04:16:47.000Z",
-     "lastChanged": "2026-11-08T22:01:49.583Z",
-     "lastChecked": "2026-11-09T09:33:39.746Z",
+     "lastChanged": "2026-12-09T09:40:18.342Z",
+     "lastChecked": "2026-12-09T09:39:57.819Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.746Z",
-      "blocks": 157,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:57.819Z",
+      "blocks": 152,
+      "changed": true
      }
     },
     {
      "id": "receptionist",
      "type": "product",
      "url": "https://www.withallo.com/product/ai-receptionist",
-     "versions": 3,
+     "versions": 4,
      "firstSeen": "2026-08-25T21:54:12.000Z",
-     "lastChanged": "2026-11-04T13:35:04.765Z",
-     "lastChecked": "2026-11-09T09:33:39.756Z",
+     "lastChanged": "2026-12-09T09:40:18.542Z",
+     "lastChecked": "2026-12-09T09:39:58.359Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.756Z",
-      "blocks": 180,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:58.359Z",
+      "blocks": 182,
+      "changed": true
      }
     },
     {
      "id": "integrations",
      "type": "integrations",
      "url": "https://www.withallo.com/integrations",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-10-03T14:06:39.000Z",
-     "lastChanged": "2026-11-04T15:33:29.491Z",
-     "lastChecked": "2026-11-09T09:33:39.845Z",
+     "lastChanged": "2026-12-09T09:40:18.718Z",
+     "lastChecked": "2026-12-09T09:39:58.524Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:39.845Z",
-      "blocks": 136,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:58.524Z",
+      "blocks": 212,
+      "changed": true
      }
     },
     {
      "id": "changelog",
      "type": "changelog",
      "url": "https://www.withallo.com/changelog",
-     "versions": 6,
+     "versions": 7,
      "firstSeen": "2026-01-26T18:39:33.000Z",
-     "lastChanged": "2026-11-04T13:35:05.125Z",
-     "lastChecked": "2026-11-09T09:33:40.034Z",
+     "lastChanged": "2026-12-09T09:40:19.875Z",
+     "lastChecked": "2026-12-09T09:39:58.742Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.034Z",
-      "blocks": 392,
-      "changed": false
+      "checkedAt": "2026-12-09T09:39:58.742Z",
+      "blocks": 449,
+      "changed": true
      }
     }
    ],
@@ -922,6 +942,7 @@
     "Mobile app",
     "Outbound calls",
     "Public API",
+    "Shared inbox / team",
     "Transcripts",
     "Web chat widget"
    ]
@@ -935,7 +956,7 @@
    "isSelf": false,
    "headline": "The AI that runs your local business",
    "title": "Beside: The AI operating system that runs your local business",
-   "description": "Beside makes your business visible to new customers, captures and converts every lead, and keeps your regulars coming back. Phone, receptionist, follow-up, CRM, website, reputation, ads, and scheduling. One system, working while you work. Join the waitlist.",
+   "description": "Beside makes your business visible to new customers, captures and converts every lead, and keeps your regulars coming back. Phone, receptionist, follow-up, CRM, reputation, and scheduling. One system, working while you work. Join the waitlist.",
    "startingPrice": "$29/mo",
    "facts": {
     "prices": [
@@ -948,7 +969,6 @@
     ],
     "integrations": [
      "Attio",
-     "ChatGPT",
      "Google Business Profile",
      "Google Sheets",
      "HubSpot",
@@ -1015,45 +1035,45 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.beside.com/",
-     "versions": 85,
+     "versions": 86,
      "firstSeen": "2025-11-15T09:24:13.000Z",
-     "lastChanged": "2026-11-09T09:18:30.022Z",
-     "lastChecked": "2026-11-09T09:33:40.051Z",
+     "lastChanged": "2026-12-09T09:40:38.905Z",
+     "lastChecked": "2026-12-09T09:40:18.344Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.051Z",
-      "blocks": 241,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:18.344Z",
+      "blocks": 226,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://www.beside.com/phone/pricing",
-     "versions": 3,
+     "versions": 4,
      "firstSeen": "2026-09-29T16:01:47.000Z",
-     "lastChanged": "2026-11-04T13:35:24.945Z",
-     "lastChecked": "2026-11-09T09:33:40.064Z",
+     "lastChanged": "2026-12-09T09:40:38.775Z",
+     "lastChecked": "2026-12-09T09:40:18.543Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.064Z",
-      "blocks": 190,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:18.543Z",
+      "blocks": 189,
+      "changed": true
      }
     },
     {
      "id": "integrations",
      "type": "integrations",
      "url": "https://www.beside.com/integrations",
-     "versions": 8,
+     "versions": 9,
      "firstSeen": "2025-11-15T15:54:47.000Z",
-     "lastChanged": "2026-11-04T13:35:25.023Z",
-     "lastChecked": "2026-11-09T09:33:40.157Z",
+     "lastChanged": "2026-12-09T09:40:38.998Z",
+     "lastChecked": "2026-12-09T09:40:18.719Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.157Z",
-      "blocks": 68,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:18.719Z",
+      "blocks": 67,
+      "changed": true
      }
     }
    ],
@@ -1132,15 +1152,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.goodcall.com/",
-     "versions": 8,
+     "versions": 9,
      "firstSeen": "2025-10-27T19:14:09.000Z",
-     "lastChanged": "2026-11-04T13:35:25.998Z",
-     "lastChecked": "2026-11-09T09:33:40.191Z",
+     "lastChanged": "2026-12-09T09:40:40.446Z",
+     "lastChecked": "2026-12-09T09:40:19.876Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.191Z",
-      "blocks": 187,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:19.876Z",
+      "blocks": 188,
+      "changed": true
      }
     },
     {
@@ -1150,10 +1170,10 @@
      "versions": 8,
      "firstSeen": "2025-10-10T06:17:42.000Z",
      "lastChanged": "2026-11-04T13:35:45.289Z",
-     "lastChecked": "2026-11-09T09:33:40.311Z",
+     "lastChecked": "2026-12-09T09:40:38.776Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.311Z",
+      "checkedAt": "2026-12-09T09:40:38.776Z",
       "blocks": 62,
       "changed": false
      }
@@ -1190,6 +1210,7 @@
     ],
     "integrations": [
      "Google Business Profile",
+     "Shopify",
      "Zapier"
     ],
     "industries": [
@@ -1229,30 +1250,30 @@
      "id": "home",
      "type": "homepage",
      "url": "https://heyrosie.com/",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-07T22:27:47.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:40.320Z",
+     "lastChanged": "2026-12-09T09:40:59.216Z",
+     "lastChecked": "2026-12-09T09:40:38.912Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.320Z",
-      "blocks": 258,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:38.912Z",
+      "blocks": 268,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://heyrosie.com/pricing",
-     "versions": 7,
+     "versions": 8,
      "firstSeen": "2025-10-07T21:08:57.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:40.327Z",
+     "lastChanged": "2026-12-09T09:40:59.255Z",
+     "lastChecked": "2026-12-09T09:40:38.998Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.327Z",
-      "blocks": 143,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:38.998Z",
+      "blocks": 149,
+      "changed": true
      }
     }
    ],
@@ -1369,15 +1390,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://www.myaifrontdesk.com/",
-     "versions": 14,
+     "versions": 15,
      "firstSeen": "2025-10-14T13:39:38.000Z",
-     "lastChanged": "2026-11-04T13:35:45.489Z",
-     "lastChecked": "2026-11-09T09:33:40.481Z",
+     "lastChanged": "2026-12-09T09:40:59.437Z",
+     "lastChecked": "2026-12-09T09:40:39.032Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.481Z",
-      "blocks": 283,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:39.032Z",
+      "blocks": 299,
+      "changed": true
      }
     },
     {
@@ -1387,10 +1408,10 @@
      "versions": 9,
      "firstSeen": "2025-10-11T08:04:47.000Z",
      "lastChanged": "2026-11-09T04:39:33.287Z",
-     "lastChecked": "2026-11-09T09:33:40.493Z",
+     "lastChecked": "2026-12-09T09:40:40.447Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.493Z",
+      "checkedAt": "2026-12-09T09:40:40.447Z",
       "blocks": 278,
       "changed": false
      }
@@ -1402,10 +1423,10 @@
      "versions": 7,
      "firstSeen": "2025-12-09T19:38:13.000Z",
      "lastChanged": "2026-11-04T13:35:46.339Z",
-     "lastChecked": "2026-11-09T09:33:40.593Z",
+     "lastChecked": "2026-12-09T09:40:40.555Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.593Z",
+      "checkedAt": "2026-12-09T09:40:40.555Z",
       "blocks": 156,
       "changed": false
      }
@@ -1437,14 +1458,13 @@
    "url": "https://smith.ai/",
    "focus": "Hybrid AI + live human receptionists, intake and payments",
    "isSelf": false,
-   "headline": "Answer every call, book the consult, sign more clients .",
+   "headline": "End-to-end intake for law firms",
    "title": "Smith.ai 24/7 AI Receptionists & Live Human Agents",
    "description": "Smith.ai offers the best AI agents and live North America-based receptionists to capture and convert more leads. Call answering, intake, and scheduling for small businesses since 2015. Setup in minutes.",
    "startingPrice": "$15/mo",
    "facts": {
     "prices": [
      "$0.50/call",
-     "$0/mo",
      "$1.60/call",
      "$1.67/call",
      "$10.50/call",
@@ -1454,9 +1474,11 @@
      "$2.50/call",
      "$2/call",
      "$2100/mo",
+     "$270/mo",
      "$3/call",
      "$300/mo",
      "$5/number",
+     "$50/mo",
      "$500/mo",
      "$7/call",
      "$8.50/call",
@@ -1500,7 +1522,6 @@
      "Call transfer",
      "Carrier / phone line",
      "Email follow-up",
-     "Free trial",
      "Lead qualification",
      "Live human agents",
      "Local numbers",
@@ -1524,45 +1545,45 @@
      "id": "home",
      "type": "homepage",
      "url": "https://smith.ai/",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-31T14:17:48.000Z",
-     "lastChanged": "2026-11-04T13:36:05.441Z",
-     "lastChecked": "2026-11-09T09:33:40.607Z",
+     "lastChanged": "2026-12-09T09:41:01.091Z",
+     "lastChecked": "2026-12-09T09:40:40.908Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.607Z",
-      "blocks": 216,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:40.908Z",
+      "blocks": 217,
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://smith.ai/pricing/receptionists",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-10-26T10:00:40.000Z",
-     "lastChanged": "2026-11-04T13:36:05.542Z",
-     "lastChecked": "2026-11-09T09:33:40.732Z",
+     "lastChanged": "2026-12-09T09:41:19.319Z",
+     "lastChecked": "2026-12-09T09:40:59.217Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.732Z",
-      "blocks": 114,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:59.217Z",
+      "blocks": 117,
+      "changed": true
      }
     },
     {
      "id": "ai",
      "type": "product",
      "url": "https://smith.ai/ai-receptionist",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-10-15T04:40:53.000Z",
-     "lastChanged": "2026-11-04T13:36:05.636Z",
-     "lastChecked": "2026-11-09T09:33:40.778Z",
+     "lastChanged": "2026-12-09T09:41:19.370Z",
+     "lastChecked": "2026-12-09T09:40:59.255Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.778Z",
-      "blocks": 170,
-      "changed": false
+      "checkedAt": "2026-12-09T09:40:59.255Z",
+      "blocks": 156,
+      "changed": true
      }
     },
     {
@@ -1572,10 +1593,10 @@
      "versions": 7,
      "firstSeen": "2025-12-25T09:01:16.000Z",
      "lastChanged": "2026-11-04T13:36:06.393Z",
-     "lastChecked": "2026-11-09T09:33:40.799Z",
+     "lastChecked": "2026-12-09T09:40:59.439Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.799Z",
+      "checkedAt": "2026-12-09T09:40:59.439Z",
       "blocks": 85,
       "changed": false
      }
@@ -1588,7 +1609,6 @@
     "Call routing",
     "Call transfer",
     "Email follow-up",
-    "Free trial",
     "Lead qualification",
     "Live human agents",
     "Multilingual",
@@ -1628,9 +1648,11 @@
      "Google Calendar",
      "Outlook",
      "Square",
+     "Stripe",
      "Zapier"
     ],
     "industries": [
+     "Cafes",
      "Dental",
      "Enterprise",
      "Fitness",
@@ -1660,6 +1682,7 @@
      "Message taking",
      "Multilingual",
      "Number porting",
+     "Payments",
      "Public API",
      "Quotes & estimates",
      "Spam blocking",
@@ -1680,45 +1703,45 @@
      "id": "home",
      "type": "homepage",
      "url": "https://upfirst.ai/",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-19T20:56:16.000Z",
-     "lastChanged": "2026-11-06T15:25:12.045Z",
-     "lastChecked": "2026-11-09T09:33:40.823Z",
+     "lastChanged": "2026-12-09T09:41:19.653Z",
+     "lastChecked": "2026-12-09T09:40:59.469Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.823Z",
+      "checkedAt": "2026-12-09T09:40:59.469Z",
       "blocks": 165,
-      "changed": false
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://upfirst.ai/pricing",
-     "versions": 7,
+     "versions": 8,
      "firstSeen": "2025-11-07T06:44:30.000Z",
-     "lastChanged": "2026-11-05T13:59:41.541Z",
-     "lastChecked": "2026-11-09T09:33:40.849Z",
+     "lastChanged": "2026-12-09T09:41:21.179Z",
+     "lastChecked": "2026-12-09T09:41:01.093Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.849Z",
+      "checkedAt": "2026-12-09T09:41:01.093Z",
       "blocks": 142,
-      "changed": false
+      "changed": true
      }
     },
     {
      "id": "features",
      "type": "product",
      "url": "https://upfirst.ai/features",
-     "versions": 5,
+     "versions": 6,
      "firstSeen": "2025-10-12T18:39:52.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:40.927Z",
+     "lastChanged": "2026-12-09T09:41:39.431Z",
+     "lastChecked": "2026-12-09T09:41:19.320Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:40.927Z",
+      "checkedAt": "2026-12-09T09:41:19.320Z",
       "blocks": 33,
-      "changed": false
+      "changed": true
      }
     },
     {
@@ -1728,10 +1751,10 @@
      "versions": 4,
      "firstSeen": "2025-10-12T17:00:49.000Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:41.118Z",
+     "lastChecked": "2026-12-09T09:41:19.371Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:41.118Z",
+      "checkedAt": "2026-12-09T09:41:19.371Z",
       "blocks": 16,
       "changed": false
      }
@@ -1740,15 +1763,15 @@
      "id": "changelog",
      "type": "changelog",
      "url": "https://upfirst.ai/changelog",
-     "versions": 4,
+     "versions": 5,
      "firstSeen": "2026-03-14T02:26:21.000Z",
-     "lastChanged": "2026-11-04T13:36:25.842Z",
-     "lastChecked": "2026-11-09T09:33:41.152Z",
+     "lastChanged": "2026-12-09T09:41:39.634Z",
+     "lastChecked": "2026-12-09T09:41:19.444Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:41.152Z",
-      "blocks": 320,
-      "changed": false
+      "checkedAt": "2026-12-09T09:41:19.444Z",
+      "blocks": 343,
+      "changed": true
      }
     },
     {
@@ -1758,10 +1781,10 @@
      "versions": 1,
      "firstSeen": "2026-10-01T17:23:01.457Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:41.159Z",
+     "lastChecked": "2026-12-09T09:41:19.654Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:41.159Z",
+      "checkedAt": "2026-12-09T09:41:19.654Z",
       "blocks": 18,
       "changed": false
      }
@@ -1776,6 +1799,7 @@
     "Lead qualification",
     "MCP server",
     "Multilingual",
+    "Payments",
     "Public API",
     "Spam blocking",
     "Toll-free numbers",
@@ -1790,7 +1814,7 @@
    "url": "https://newo.ai/",
    "focus": "Ready-to-deploy voice AI receptionists across verticals",
    "isSelf": false,
-   "headline": "Voice AI that doesn’t just talk It gets the work done",
+   "headline": "The #1 Voice AI for IVR",
    "title": "Ready-to-Deploy Voice AI for Real Business Outcomes | Newo",
    "description": "Newo is the ready-to-deploy Voice AI for human-quality conversations and real business outcomes. Experience the accuracy and speed for yourself.",
    "startingPrice": "$299/mo",
@@ -1804,14 +1828,13 @@
      "Dental",
      "Enterprise",
      "Franchises",
-     "Insurance",
-     "Restaurants"
+     "Medical"
     ],
     "capabilities": [
      "24/7 answering",
      "Analytics",
-     "Bookings & reservations",
      "Call routing",
+     "Call transfer",
      "HIPAA",
      "IVR / phone tree",
      "Message taking",
@@ -1828,15 +1851,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://newo.ai/",
-     "versions": 10,
+     "versions": 11,
      "firstSeen": "2025-10-17T04:26:40.000Z",
-     "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-11-09T09:33:41.190Z",
+     "lastChanged": "2026-12-09T09:41:39.898Z",
+     "lastChecked": "2026-12-09T09:41:19.677Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:41.190Z",
-      "blocks": 87,
-      "changed": false
+      "checkedAt": "2026-12-09T09:41:19.677Z",
+      "blocks": 50,
+      "changed": true
      }
     },
     {
@@ -1846,10 +1869,10 @@
      "versions": 5,
      "firstSeen": "2025-10-10T03:04:17.000Z",
      "lastChanged": "2026-11-04T13:36:26.782Z",
-     "lastChecked": "2026-11-09T09:33:41.201Z",
+     "lastChecked": "2026-12-09T09:41:21.179Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-11-09T09:33:41.201Z",
+      "checkedAt": "2026-12-09T09:41:21.179Z",
       "blocks": 71,
       "changed": false
      }
@@ -1858,6 +1881,7 @@
    "gaps": [
     "Analytics",
     "Call routing",
+    "Call transfer",
     "HIPAA",
     "IVR / phone tree",
     "Outbound calls",
@@ -1868,6 +1892,2309 @@
   }
  ],
  "events": [
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Positioning",
+   "significance": "high",
+   "title": "Headline changed to “The #1 Voice AI for IVR”",
+   "before": "Voice AI that doesn’t just talk It gets the work done",
+   "after": "The #1 Voice AI for IVR",
+   "competitor": "newo",
+   "id": "881309186a",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: 24/7 answering, Call transfer",
+   "added": [
+    "24/7 answering",
+    "Call transfer"
+   ],
+   "competitor": "newo",
+   "id": "373d7ed812",
+   "a1": [
+    "a1mobile gap: Call transfer"
+   ]
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "high",
+   "title": "New on the homepage: “No more robotic IVR. No more hold music.”, “Every call gets answered. Every caller feels heard.”, “200 Concurrent Calls” +5 more",
+   "added": [
+    "The #1 Voice AI for IVR",
+    "Create a Voice AI Agent that handles the calls your business gets, 24/7.",
+    "Create your AI IVR",
+    "AI IVR ready for conversation in minutes. Deploy in days.",
+    "No more robotic IVR.",
+    "No more hold music.",
+    "Callers want an answer, not a menu to work through.",
+    "Your customers get frustrated, their concerns go unanswered, revenue is missed, and customers churn.",
+    "Give them a conversation that ends in a resolution.",
+    "Every call gets answered.",
+    "Every caller feels heard.",
+    "78% call containment"
+   ],
+   "removed": [
+    "Voice AI for real work",
+    "Voice AI that doesn’t just talk",
+    "It gets the work done",
+    "Give Newo a job. It learns your business, talks naturally with your customers, and completes the next step in the systems you already use.",
+    "Enter your website and Newo builds an agent that already knows your business.",
+    "Built for every conversation",
+    "Built around the work",
+    "your business needs done",
+    "Newo works across industries to handle customer calls, bookings, questions,",
+    "routing, and service requests in the systems each business already uses.",
+    "Replaces the IVR, answers support questions, and routes the overflow.",
+    "Dental & Orthodontics"
+   ],
+   "volume": 4459,
+   "competitor": "newo",
+   "id": "e93e91f7ff",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Medical",
+   "added": [
+    "Medical"
+   ],
+   "competitor": "newo",
+   "id": "5dd4e811fc",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "low",
+   "title": "Verticals dropped from copy: Enterprise, Insurance, Restaurants",
+   "removed": [
+    "Enterprise",
+    "Insurance",
+    "Restaurants"
+   ],
+   "competitor": "newo",
+   "id": "41d2d3625d",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://newo.ai/",
+   "at": "2026-12-09T09:41:39.898Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: Bookings & reservations",
+   "removed": [
+    "Bookings & reservations"
+   ],
+   "competitor": "newo",
+   "id": "09005160de",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Payments",
+   "added": [
+    "Payments"
+   ],
+   "competitor": "upfirst",
+   "id": "574952a4d7",
+   "a1": [
+    "a1mobile gap: Payments"
+   ]
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: AI receptionist",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "7065d940b4",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Call routing",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "b939511d75",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Voices",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "490941f6c3",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Text answering",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "04455c47d7",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Appointment scheduling",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "6f23b040e1",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Integrations",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "ebffc92de6",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Add background noise to your agent's calls",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds.",
+    "You'll find it under Agents > General > Background noise ."
+   ],
+   "competitor": "upfirst",
+   "id": "880741956c",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Collect payments or deposits over text",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "20acb59952",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Your agent now replies to texts",
+   "added": [
+    "Claudimarley Silva at Prime House Flooring",
+    "Add background noise to your agent's calls",
+    "You can add subtle background noise to make calls sound more natural. Pick between office, driving, cafe, or city street sounds."
+   ],
+   "competitor": "upfirst",
+   "id": "d147ec4e4b",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions Stripe",
+   "added": [
+    "Stripe"
+   ],
+   "competitor": "upfirst",
+   "id": "4d86e343f1",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://upfirst.ai/changelog",
+   "at": "2026-12-09T09:41:39.634Z",
+   "prevAt": "2026-11-04T13:36:25.842Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Cafes",
+   "added": [
+    "Cafes"
+   ],
+   "competitor": "upfirst",
+   "id": "33b35d6dd2",
+   "a1": [
+    "Moving into an a1mobile vertical"
+   ]
+  },
+  {
+   "pageId": "ai",
+   "pageType": "product",
+   "url": "https://smith.ai/ai-receptionist",
+   "at": "2026-12-09T09:41:19.370Z",
+   "prevAt": "2026-11-04T13:36:05.636Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New on the product page: “Get started. Train and improve. Launch with confidence.”, “Get started. Grow when you’re ready.”, “Train it. Trust it. Then go live.” +2 more",
+   "added": [
+    "Get started now Book a consultation",
+    "Get started. Train and improve. Launch with confidence.",
+    "Get started, risk free 25 calls a month for $50, with a 30-day money-back guarantee. Set up your AI Receptionist in about 15 minutes. Not the right fit? Get your money back within 30 days.",
+    "Optimize in Quality Studio Set your goals, run simulated calls and see exactly how your AI Receptionist handles them before going live. Quickly optimize by accepting automated suggestions for improvement. Your AI gets better every time you use it.",
+    "Go live with confidence Turn on real calls when you’re ready, and watch your quality score climb as your AI learns from every conversation. No more 0%-or-100% guesswork.",
+    "All features are included in every plan.",
+    "Get started. Grow when you’re ready.",
+    "Try it and trust it first. $50/mo 25 calls/mo ($3.00/call after that)",
+    "24/7 call handling on our latest voice model",
+    "Lead qualification & full intake",
+    "Appointment booking & custom call routing",
+    "Human escalation when you need it"
+   ],
+   "removed": [
+    "Get started free Book a consultation 25 calls / month on us",
+    "Try it free. Train and improve. Launch with confidence.",
+    "Get in free No commitment, and free forever until you need >25 calls/month. Set up your AI Receptionist in ~15 minutes. Not a trial. Real capability, every month, for free.",
+    "Optimize in Quality Studio Set your goals, run up to 50 simulated scenarios/month for free, and see exactly how your AI handles them before going live. Quickly optimize by accepting automated suggestions for improvement Your AI gets better every time you use it.",
+    "Go live with confidence Turn on real calls when you’re ready — and watch your quality score climb as your AI learns from every conversation. No more 0%-or-100% guesswork.",
+    "All features are included in every plans, including the free plan.",
+    "Launch your AI Receptionist for free",
+    "Go live with 25 live calls for free every month, see how the AI handles your actual callers, and easily upgrade when you need more.",
+    "25 live calls / month, free every month",
+    "No setup fees, no contracts to sign",
+    "Overages toggle on or off — you’re in control",
+    "Free forever $0/mo 25 live calls/month, CC required at signup, no charge until you authorize. Setup takes ~15 minutes."
+   ],
+   "volume": 3886,
+   "competitor": "smith",
+   "id": "4071e5bb8e",
+   "a1": []
+  },
+  {
+   "pageId": "ai",
+   "pageType": "product",
+   "url": "https://smith.ai/ai-receptionist",
+   "at": "2026-12-09T09:41:19.370Z",
+   "prevAt": "2026-11-04T13:36:05.636Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Price points changed: $0/mo → $50/mo, $270/mo",
+   "added": [
+    "$50/mo",
+    "$270/mo"
+   ],
+   "removed": [
+    "$0/mo"
+   ],
+   "competitor": "smith",
+   "id": "63b95852d9",
+   "a1": [
+    "Undercuts $99: $50/mo"
+   ]
+  },
+  {
+   "pageId": "ai",
+   "pageType": "product",
+   "url": "https://smith.ai/ai-receptionist",
+   "at": "2026-12-09T09:41:19.370Z",
+   "prevAt": "2026-11-04T13:36:05.636Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "low",
+   "title": "No longer mentions Calendly",
+   "removed": [
+    "Calendly"
+   ],
+   "competitor": "smith",
+   "id": "bb21f1873b",
+   "a1": []
+  },
+  {
+   "pageId": "ai",
+   "pageType": "product",
+   "url": "https://smith.ai/ai-receptionist",
+   "at": "2026-12-09T09:41:19.370Z",
+   "prevAt": "2026-11-04T13:36:05.636Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "low",
+   "title": "Verticals dropped from copy: Enterprise",
+   "removed": [
+    "Enterprise"
+   ],
+   "competitor": "smith",
+   "id": "a8ffd2bdeb",
+   "a1": []
+  },
+  {
+   "pageId": "ai",
+   "pageType": "product",
+   "url": "https://smith.ai/ai-receptionist",
+   "at": "2026-12-09T09:41:19.370Z",
+   "prevAt": "2026-11-04T13:36:05.636Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: Free trial",
+   "removed": [
+    "Free trial"
+   ],
+   "competitor": "smith",
+   "id": "3bb2076525",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://smith.ai/pricing/receptionists",
+   "at": "2026-12-09T09:41:19.319Z",
+   "prevAt": "2026-11-04T13:36:05.542Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "low",
+   "title": "Copy edits on the pricing page (3 lines added)",
+   "added": [
+    "“The unique thing about Smith.ai is I don’t think of it as an answering service. It’s a receptionist service. With Smith.ai answering, my clients have confidence that they’re reached an office that can actually help them.” — Josh Youngblood, The Youngblood Group. Read case study .",
+    "“People are more likely to set an appointment with someone they can talk to rather than just leave a voicemail.” — James Hausen, Hausen Law. Read case study .",
+    "Review scores: Clutch 4.8, G2 4.9, Capterra 4.8, Trustpilot 4.3."
+   ],
+   "removed": [],
+   "volume": 503,
+   "competitor": "smith",
+   "id": "31acbef8fe",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://smith.ai/",
+   "at": "2026-12-09T09:41:01.091Z",
+   "prevAt": "2026-11-04T13:36:05.441Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Positioning",
+   "significance": "high",
+   "title": "Headline changed to “End-to-end intake for law firms / End-to-end intake for law firms”",
+   "before": "Answer every call, book the consult, sign more clients . / Answer every call, book the consult, sign more clients.",
+   "after": "End-to-end intake for law firms / End-to-end intake for law firms",
+   "competitor": "smith",
+   "id": "5bdc5fd24a",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://smith.ai/",
+   "at": "2026-12-09T09:41:01.091Z",
+   "prevAt": "2026-11-04T13:36:05.441Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "New on the homepage: “We analyzed 3.2 million calls answered across 4k+ law firms ”, “Tailored to your practice areas, not a generic script.”",
+   "added": [
+    "End-to-end intake for law firms",
+    "Answer every call. Qualify every lead. Close better clients. We’ll cover the phones so you can focus on the casework.",
+    "Book a consultation · Get started now",
+    "Video: How it works — Smith.ai: The End-to-End Intake System for Law Firms. Want to hear how our AI handles your real call? Try the live demo below.",
+    "Featured in: Forbes, Above the Law, LawNext, Lawyerist, Legal Toolkit, The Un-Billable Hour and the Kennedy-Mighell Report.",
+    "Tailored to your practice areas, not a generic script.",
+    "Custom flows for every practice area and case type, optimized using data from millions of transcripts. Callers hang up feeling heard and knowing what’s next.",
+    "Answers on the first ring, day or night. Handles routine intake, books the consult, and humans are always available to step in. AI Receptionist"
+   ],
+   "removed": [
+    "Answer every call, book the consult, sign more clients.",
+    "Smith.ai runs end-to-end intake for law firms. AI and live agents trained on your firm convert callers, 24/7.",
+    "Book a consultation · Get started for free — 25 calls / month, free forever",
+    "Featured in: Above the Law, LawNext, Lawyerist, Legal Toolkit, The Un-Billable Hour and the Kennedy-Mighell Report.",
+    "Book a consultation · Get started for free",
+    "Tailored to your practice areas and intake process, not a generic script.",
+    "Tell us what’s important, and we’ll build the right flows for every practice area and case type. Callers get off the phone feeling heard and ready for next steps.",
+    "Answers on the first ring, day or night. Handles routine intake, books the consult, and humans are always available to step in. Try it free before you commit. AI Receptionist"
+   ],
+   "volume": 1615,
+   "competitor": "smith",
+   "id": "467bd1e5af",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://smith.ai/",
+   "at": "2026-12-09T09:41:01.091Z",
+   "prevAt": "2026-11-04T13:36:05.441Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: Free trial",
+   "removed": [
+    "Free trial"
+   ],
+   "competitor": "smith",
+   "id": "d358cff378",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.myaifrontdesk.com/",
+   "at": "2026-12-09T09:40:59.437Z",
+   "prevAt": "2026-11-04T13:35:45.489Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Multilingual, Quotes & estimates",
+   "added": [
+    "Multilingual",
+    "Quotes & estimates"
+   ],
+   "competitor": "frontdesk",
+   "id": "70681aa42d",
+   "a1": [
+    "a1mobile gap: Multilingual"
+   ]
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.myaifrontdesk.com/",
+   "at": "2026-12-09T09:40:59.437Z",
+   "prevAt": "2026-11-04T13:35:45.489Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "high",
+   "title": "New on the homepage: “What Frontdesk's AI receptionist does on every call”, “Answers every call, 24/7”, “Books appointments on your live calendar” +6 more",
+   "added": [
+    "Frontdesk answers every call 24/7, books appointments, and follows up by text, learning your business and remembering every customer.",
+    "What Frontdesk's AI receptionist does on every call",
+    "An AI receptionist is a voice agent that answers your business phone, talks with callers in natural language, and finishes the job: booking, routing, and following up. Here is what Frontdesk handles from the first ring.",
+    "Answers every call, 24/7",
+    "Nights, weekends, holidays, and lunch rushes. Callers hear a natural voice on the first ring instead of hold music or voicemail.",
+    "Books appointments on your live calendar",
+    "It checks real availability, books the slot, and texts a confirmation, so the appointment is set before the call ends.",
+    "Qualifies leads and routes calls",
+    "It asks your qualifying questions, then transfers urgent calls to the right person or sends a real-time alert with the full transcript.",
+    "Follows up by text and email",
+    "After the call it sends the quote, link, or reminder the caller asked for, and picks the thread back up when they reply.",
+    "Remembers every caller"
+   ],
+   "removed": [
+    "Frontdesk agents learn your business, remember every customer, and get better after every conversation.",
+    "Every workforce starts somewhere. Meet the AI receptionist , the voice agent that answers every call 24/7.",
+    "Point solutions forget the customer the moment a call ends. Frontdesk extracts structured data from every interaction and uses it to act.",
+    "An AI receptionist is a voice agent that answers every call 24/7, qualifies the caller and books the appointment. Frontdesk's AI receptionist also texts, emails and chats from the same memory, and it is where most Frontdesk customers start.",
+    "Frontdesk's AI receptionist starts free and scales by usage. The Free plan covers limited monthly minutes with no credit card, paid plans add more minutes, advanced integrations, and concurrent calls, and the Enterprise plan covers high-volume operators and multi-location businesses with custom pricing. Most customers replace thousands of dollars in monthly answering-service or staffing costs.",
+    "Yes. The Free plan gives you full access to the AI workforce with limited monthly usage, no credit card required. You can also call our AI demo line at +1 (864) 619-0619 to hear it in action, or book a free call with our customer success team."
+   ],
+   "volume": 3687,
+   "competitor": "frontdesk",
+   "id": "eee37922af",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.myaifrontdesk.com/",
+   "at": "2026-12-09T09:40:59.437Z",
+   "prevAt": "2026-11-04T13:35:45.489Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "New price points: $99/mo",
+   "added": [
+    "$99/mo"
+   ],
+   "removed": [],
+   "competitor": "frontdesk",
+   "id": "67a502dfba",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://heyrosie.com/pricing",
+   "at": "2026-12-09T09:40:59.255Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Lead qualification",
+   "added": [
+    "Lead qualification"
+   ],
+   "competitor": "rosie",
+   "id": "201da4da8d",
+   "a1": [
+    "a1mobile gap: Lead qualification"
+   ]
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://heyrosie.com/pricing",
+   "at": "2026-12-09T09:40:59.255Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions Shopify",
+   "added": [
+    "Shopify"
+   ],
+   "competitor": "rosie",
+   "id": "d1b8b6304f",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://heyrosie.com/pricing",
+   "at": "2026-12-09T09:40:59.255Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "low",
+   "title": "Copy edits on the pricing page (2 lines added, 1 line removed)",
+   "added": [
+    "Agent Training & Voices",
+    "Appointments & Transfers"
+   ],
+   "removed": [
+    "Get updates on Rosie"
+   ],
+   "volume": 67,
+   "competitor": "rosie",
+   "id": "dcd7935ad6",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://heyrosie.com/",
+   "at": "2026-12-09T09:40:59.216Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions Shopify",
+   "added": [
+    "Shopify"
+   ],
+   "competitor": "rosie",
+   "id": "def3d736c3",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://heyrosie.com/",
+   "at": "2026-12-09T09:40:59.216Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "low",
+   "title": "Copy edits on the homepage (6 lines added, 1 line removed)",
+   "added": [
+    "See more ways you can configure Rosie →",
+    "See how Rosie handles your calls and meetings →",
+    "See how Rosie’s website chat and lead capture works →",
+    "See how Rosie keeps you in the loop →",
+    "Agent Training & Voices",
+    "Appointments & Transfers"
+   ],
+   "removed": [
+    "Get updates on Rosie"
+   ],
+   "volume": 243,
+   "competitor": "rosie",
+   "id": "59b09285b9",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.goodcall.com/",
+   "at": "2026-12-09T09:40:40.446Z",
+   "prevAt": "2026-11-04T13:35:25.998Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "low",
+   "title": "Copy edits on the homepage (1 line added)",
+   "added": [
+    "Security and compliance details in our Trust Center."
+   ],
+   "removed": [],
+   "volume": 52,
+   "competitor": "goodcall",
+   "id": "af049c8165",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.beside.com/integrations",
+   "at": "2026-12-09T09:40:38.998Z",
+   "prevAt": "2026-11-04T13:35:25.023Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "low",
+   "title": "Copy edits on the integrations page (2 lines added, 3 lines removed)",
+   "added": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Compare"
+   ],
+   "removed": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager Website Builder Ads Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Website Audit Compare",
+    "Beside for agencies"
+   ],
+   "volume": 315,
+   "competitor": "beside",
+   "id": "ed44f2fdf5",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.beside.com/",
+   "at": "2026-12-09T09:40:38.905Z",
+   "prevAt": "2026-11-09T09:18:30.022Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Call summaries, Transcripts",
+   "added": [
+    "Call summaries",
+    "Transcripts"
+   ],
+   "competitor": "beside",
+   "id": "207203cb7d",
+   "a1": [
+    "a1mobile gap: Transcripts"
+   ]
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.beside.com/",
+   "at": "2026-12-09T09:40:38.905Z",
+   "prevAt": "2026-11-09T09:18:30.022Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Positioning",
+   "significance": "medium",
+   "title": "Meta description rewritten",
+   "before": "Beside makes your business visible to new customers, captures and converts every lead, and keeps your regulars coming back. Phone, receptionist, follow-up, CRM, website, reputation, ads, and scheduling. One system, working while you work. Join the waitlist.",
+   "after": "Beside makes your business visible to new customers, captures and converts every lead, and keeps your regulars coming back. Phone, receptionist, follow-up, CRM, reputation, and scheduling. One system, working while you work. Join the waitlist.",
+   "competitor": "beside",
+   "id": "2c8ab17132",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.beside.com/",
+   "at": "2026-12-09T09:40:38.905Z",
+   "prevAt": "2026-11-09T09:18:30.022Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Copy edits on the homepage (7 lines added, 19 lines removed)",
+   "added": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Compare",
+    "Visibility, reviews, a stronger local presence",
+    "One agent to run your calls, follow-ups, and reviews. For nail salons, barbers, plumbers, electricians, and contractors.",
+    "Live Agent: drafted review replies and testimonials, approved in one tap.",
+    "Open a job request to read the customer’s call summary, next steps, and transcript.",
+    "An AI operating system for small local businesses. It brings everything you need to win and keep customers into one place that runs on its own: a business phone line, AI receptionist, lead follow-up, CRM, reputation, and scheduling. Most tools give you a dashboard and leave the work to you; Beside actually does the work."
+   ],
+   "removed": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager Website Builder Ads Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Website Audit Compare",
+    "Beside for agencies",
+    "Visibility, ads, a website that stays current",
+    "One agent to run your phone, ads, and website. For nail salons, barbers, plumbers, electricians, and contractors.",
+    "Be the business that wins the click",
+    "In Google Search, the Map Pack, and the AI answers your customers now ask first. Beside keeps you visible everywhere your next customer is looking.",
+    "Website Builder + Maintenance",
+    "A professional site built for you and kept current automatically.",
+    "Blog, SEO & GEO Soon",
+    "Show up on Google and inside ChatGPT, Perplexity, and Gemini.",
+    "Google Ads Management"
+   ],
+   "volume": 2232,
+   "competitor": "beside",
+   "id": "b63646fc44",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.beside.com/",
+   "at": "2026-12-09T09:40:38.905Z",
+   "prevAt": "2026-11-09T09:18:30.022Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "low",
+   "title": "No longer mentions ChatGPT",
+   "removed": [
+    "ChatGPT"
+   ],
+   "competitor": "beside",
+   "id": "56674bd564",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.beside.com/",
+   "at": "2026-12-09T09:40:38.905Z",
+   "prevAt": "2026-11-09T09:18:30.022Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: Analytics",
+   "removed": [
+    "Analytics"
+   ],
+   "competitor": "beside",
+   "id": "ca1969c1ca",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.beside.com/phone/pricing",
+   "at": "2026-12-09T09:40:38.775Z",
+   "prevAt": "2026-11-04T13:35:24.945Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "low",
+   "title": "Copy edits on the pricing page (2 lines added, 3 lines removed)",
+   "added": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Compare"
+   ],
+   "removed": [
+    "Beside Phone AI Receptionist Scheduling CRM Reviews Manager Website Builder Ads Manager",
+    "Blog Contact Download Beside Phone Help Center Review Writer Website Audit Compare",
+    "Beside for agencies"
+   ],
+   "volume": 315,
+   "competitor": "beside",
+   "id": "b886d9c389",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: HIPAA, Local numbers, Quotes & estimates, Shared inbox / team",
+   "added": [
+    "HIPAA",
+    "Local numbers",
+    "Quotes & estimates",
+    "Shared inbox / team"
+   ],
+   "competitor": "allo",
+   "id": "d56ed4dc6f",
+   "a1": [
+    "a1mobile gap: HIPAA, Shared inbox / team"
+   ]
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Create teams, then ring a whole team in one step",
+   "added": [
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it",
+    "Every call has a detail you’ll need later, and you won’t remember which call it was. Ask Allo AI in your own words: who mentioned a competitor, which customer asked for a quote, who came from a referral. It searches by meaning, not exact words , so it finds those calls even when your customers said it differently. In Allo AI on mobile, desktop and web, and in the Allo MCP."
+   ],
+   "competitor": "allo",
+   "id": "d63668ec9c",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Find any call by asking what was said in it",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Every call has a detail you’ll need later, and you won’t remember which call it was. Ask Allo AI in your own words: who mentioned a competitor, which customer asked for a quote, who came from a referral. It searches by meaning, not exact words , so it finds those calls even when your customers said it differently. In Allo AI on mobile, desktop and web, and in the Allo MCP."
+   ],
+   "competitor": "allo",
+   "id": "93f0981053",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Allo FM: 9 radio stations for your Power Dialer sessions",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "d0263724cb",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Listen to your AI receptionist’s calls as they happen",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "4bd9242336",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Tell the people you call that the call is recorded",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "08aedc0acd",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Connect your AI receptionist to the tools you already use",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "60f8c14404",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Switch Allo to dark mode",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "3753c65a0f",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: See why a call is ringing you, and what happened after",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "7c38c28e66",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: All your team’s tasks in one tab, CRM tasks included",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "f6cabeb290",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: 18 more apps now connect to Allo",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "deca03f3b1",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Missed calls now count for the people who were rung",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "5da3af49c4",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "Changelog: Meet Allo AI, your assistant built into Allo",
+   "added": [
+    "Create teams, then ring a whole team in one step",
+    "You can now group your people into teams in Settings > Teams , each with a name and an emoji, and the Members page shows who’s in which team. A call flow used to ring people one by one, so you picked each person in every step, on every line. A ring step can now ring a whole team , several teams at the same time, or everyone one after the other. Add a new hire to a team and they get its calls right away, without touching your call flows, and someone in two teams only rings once. Admins can also make a member team lead : a lead sees their team live in Members and their team’s numbers in Analytics, and nothing outside it. On web and desktop, and with the Allo API and MCP. How to create teams",
+    "Find any call by asking what was said in it"
+   ],
+   "competitor": "allo",
+   "id": "593ca47be8",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions Clio",
+   "added": [
+    "Clio"
+   ],
+   "competitor": "allo",
+   "id": "a0636ddfad",
+   "a1": []
+  },
+  {
+   "pageId": "changelog",
+   "pageType": "changelog",
+   "url": "https://www.withallo.com/changelog",
+   "at": "2026-12-09T09:40:19.875Z",
+   "prevAt": "2026-11-04T13:35:05.125Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Insurance, Legal",
+   "added": [
+    "Insurance",
+    "Legal"
+   ],
+   "competitor": "allo",
+   "id": "17e5010018",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.withallo.com/integrations",
+   "at": "2026-12-09T09:40:18.718Z",
+   "prevAt": "2026-11-04T15:33:29.491Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "high",
+   "title": "Now mentions Clio, Zendesk",
+   "added": [
+    "Clio",
+    "Zendesk"
+   ],
+   "competitor": "allo",
+   "id": "bf1c2c753b",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.withallo.com/integrations",
+   "at": "2026-12-09T09:40:18.718Z",
+   "prevAt": "2026-11-04T15:33:29.491Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Call summaries",
+   "added": [
+    "Call summaries"
+   ],
+   "competitor": "allo",
+   "id": "bc81046171",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.withallo.com/integrations",
+   "at": "2026-12-09T09:40:18.718Z",
+   "prevAt": "2026-11-04T15:33:29.491Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "high",
+   "title": "Major rewrite of the integrations page",
+   "added": [
+    "Log every call as a note on the right ActiveCampaign contact and its open deal, with the AI summary, the tags and the recording link",
+    "CRM Sales Marketing",
+    "Log every call and text as a note on the right AgencyZoom customer or lead, with the AI summary and a link to the recording",
+    "Your AI receptionist recognizes athenahealth patients by phone and books or cancels appointments in your athenahealth schedule",
+    "Medical Scheduling",
+    "Send every recorded Allo call to Avoma with Allo's transcript, so Avoma writes its AI notes from it",
+    "Sales AI assistant",
+    "Log every call and text in the AxisCare Call Log, on the right client, lead or caregiver, with missed calls flagged for follow-up",
+    "CRM Medical Operations",
+    "Upload every recorded Allo call to Chorus by ZoomInfo, under the right rep, so Chorus transcribes and analyzes it",
+    "Log every call and text as a phone log on the right Clio contact, filed on their open matter, with the AI summary",
+    "Log every call and text on the right Close lead as a native activity, with the AI summary, the tags and a link to the call"
+   ],
+   "removed": [],
+   "volume": 4382,
+   "competitor": "allo",
+   "id": "fc0e2e7e50",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.withallo.com/integrations",
+   "at": "2026-12-09T09:40:18.718Z",
+   "prevAt": "2026-11-04T15:33:29.491Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Dental, Medical",
+   "added": [
+    "Dental",
+    "Medical"
+   ],
+   "competitor": "allo",
+   "id": "92aa0a0ec7",
+   "a1": []
+  },
+  {
+   "pageId": "receptionist",
+   "pageType": "product",
+   "url": "https://www.withallo.com/product/ai-receptionist",
+   "at": "2026-12-09T09:40:18.542Z",
+   "prevAt": "2026-11-04T13:35:04.765Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Public API",
+   "added": [
+    "Public API"
+   ],
+   "competitor": "allo",
+   "id": "e8eabfd479",
+   "a1": [
+    "a1mobile gap: Public API"
+   ]
+  },
+  {
+   "pageId": "receptionist",
+   "pageType": "product",
+   "url": "https://www.withallo.com/product/ai-receptionist",
+   "at": "2026-12-09T09:40:18.542Z",
+   "prevAt": "2026-11-04T13:35:04.765Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "low",
+   "title": "Copy edits on the product page (2 lines added)",
+   "added": [
+    "Is there an API for AI receptionist?",
+    "Yes. AI receptionist is part of the Allo API, so you can run it from your own code or tools. The API sections behind it: AI receptionist API , calls and conversations API and webhooks . Authentication, rate limits and every endpoint are in the Allo API reference , and the Allo API page shows what you can build."
+   ],
+   "removed": [],
+   "volume": 348,
+   "competitor": "allo",
+   "id": "9b4ae8264a",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.withallo.com/pricing",
+   "at": "2026-12-09T09:40:18.342Z",
+   "prevAt": "2026-11-08T22:01:49.583Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "Price points removed: $10/seat",
+   "added": [],
+   "removed": [
+    "$10/seat"
+   ],
+   "competitor": "allo",
+   "id": "ca76fe8e07",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.withallo.com/pricing",
+   "at": "2026-12-09T09:40:18.342Z",
+   "prevAt": "2026-11-08T22:01:49.583Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Local numbers",
+   "added": [
+    "Local numbers"
+   ],
+   "competitor": "allo",
+   "id": "ec953da08c",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.withallo.com/pricing",
+   "at": "2026-12-09T09:40:18.342Z",
+   "prevAt": "2026-11-08T22:01:49.583Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "New on the pricing page: “HIPAA BAA”",
+   "added": [
+    "Best for teams from 1 to 250 people.",
+    "Send and receive SMS",
+    "Power Dialer for the whole team",
+    "5 local numbers per seat (US)",
+    "Number reputation (US)",
+    "$10 of credits per seat each month",
+    "HIPAA BAA Business Associate Agreement",
+    "Calls and recordings Transcripts and AI summaries Texts and contact notes",
+    "Signed for your whole workspace",
+    "$50 /month for the whole workspace",
+    "On Business and Ultra",
+    "HIPAA compliant phone system for patient calls"
+   ],
+   "removed": [
+    "Best for solopreneurs and freelancers.",
+    "1 business number included",
+    "Native CRM autofill",
+    "Best for growing teams, from 2 to 250 people.",
+    "Everything in Solo, plus:",
+    "AI Customer Support Agent",
+    "Create your own AI agent",
+    "Custom analytics dashboards",
+    "Custom AI voice for your IVR",
+    "Custom onboarding & SLA",
+    "Granular admin controls",
+    "Allo offers three per-seat plans, billed monthly or yearly. Solo is $10 a seat a month for one person billed yearly (or $15 monthly). Business is $32 a seat a month billed yearly (or $45 monthly). Ultra is $100 a seat a month billed yearly (or $120 monthly). Every paid plan includes AI call transcription, AI summaries and native CRM sync (HubSpot, Salesforce, Attio and more) at no extra cost, plus a business phone number, free porting of existing numbers and unlimited national calls. Two add-ons are billed on top: the AI Receptionist, at $32 a month per agent billed yearly, and the Power Dialer, at $50 a month for the whole team. Outbound SMS to US numbers is included on Business and Ultra, at no extra cost; sending elsewhere uses credits, with $5 of credit included per seat per month. Allo has no setup fees and no contracts, and includes a 3-day free trial."
+   ],
+   "volume": 6475,
+   "competitor": "allo",
+   "id": "72a83253bb",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.withallo.com/pricing",
+   "at": "2026-12-09T09:40:18.342Z",
+   "prevAt": "2026-11-08T22:01:49.583Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "low",
+   "title": "No longer mentions Slack",
+   "removed": [
+    "Slack"
+   ],
+   "competitor": "allo",
+   "id": "535c78b52e",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.withallo.com/pricing",
+   "at": "2026-12-09T09:40:18.342Z",
+   "prevAt": "2026-11-08T22:01:49.583Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: IVR / phone tree",
+   "removed": [
+    "IVR / phone tree"
+   ],
+   "competitor": "allo",
+   "id": "6744b369df",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.withallo.com/",
+   "at": "2026-12-09T09:39:58.741Z",
+   "prevAt": "2026-11-04T13:34:44.698Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Price points removed: $10/seat",
+   "added": [],
+   "removed": [
+    "$10/seat"
+   ],
+   "competitor": "allo",
+   "id": "a01fe0c8a1",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.withallo.com/",
+   "at": "2026-12-09T09:39:58.741Z",
+   "prevAt": "2026-11-04T13:34:44.698Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Enterprise",
+   "added": [
+    "Enterprise"
+   ],
+   "competitor": "allo",
+   "id": "2ef10d12e3",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.withallo.com/",
+   "at": "2026-12-09T09:39:58.741Z",
+   "prevAt": "2026-11-04T13:34:44.698Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Copy edits on the homepage (4 lines added, 2 lines removed)",
+   "added": [
+    "New: Allo AI, your assistant built into Allo. Meet Allo AI",
+    "Allo 1 to 250 seats",
+    "Enterprise Enterprise phone systems",
+    "Business is $32 a seat a month billed yearly, or $45 month to month. Ultra is $100 a seat a month, through sales. One number per seat and free porting are in the price, with no setup fee. Two things are add-ons you switch on when you need them: the AI receptionist at $32 a month per agent, and the power dialer at $50 a month for the whole team. There is no long contract either: you cancel whenever you like, and the first 30 days are money-back. See the full pricing , or what a text costs by country ."
+   ],
+   "removed": [
+    "The best alternative to Aircall, RingCentral and Quo. See the reviews",
+    "Solo is $10 a seat a month, billed yearly. Business is $32 a seat a month billed yearly, or $45 month to month. Ultra is $100 a seat a month, through sales. One number per seat and free porting are in the price, with no setup fee. Two things are add-ons you switch on when you need them: the AI receptionist at $32 a month per agent, and the power dialer at $50 a month for the whole team. There is no long contract either: you cancel whenever you like, and the first 30 days are money-back. See the full pricing , or what a text costs by country ."
+   ],
+   "volume": 1234,
+   "competitor": "allo",
+   "id": "6ab85c587f",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.quo.com/integrations",
+   "at": "2026-12-09T09:39:58.523Z",
+   "prevAt": "2026-11-05T14:05:11.490Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "high",
+   "title": "New on the integrations page: “Related resources”, “Webhooks integration”, “Manage construction projects more effectively with Quo's Job” +1 more",
+   "added": [
+    "Sync AxisCare contacts into Quo and log supported calls and texts",
+    "Webhooks integration",
+    "Manage construction projects more effectively with Quo's JobTread integration"
+   ],
+   "removed": [],
+   "volume": 162,
+   "competitor": "quo",
+   "id": "ab3ff3c21e",
+   "a1": []
+  },
+  {
+   "pageId": "sona",
+   "pageType": "product",
+   "url": "https://www.quo.com/sona",
+   "at": "2026-12-09T09:39:58.359Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "New on the product page: “Related resources”, “The evolution of Sona”",
+   "added": [
+    "1,000 free automation credits (10 calls or 20 text conversations) included on every Quo plan",
+    "1 Call = 100 credits, 1 text conversation = 50 credits",
+    "Calls shorter than 15 seconds don't consume credits.",
+    "Overage per text conversation",
+    "A text conversation is one lead’s back-and-forth with Sona. It counts once the lead has replied at least twice.",
+    "(20 conversations)",
+    "(80 conversations)",
+    "(200 conversations)",
+    "(500 conversations)",
+    "(1200 conversations)",
+    "Sona starts free — you get ~10 calls or ~20 text conversations a month at no cost. If you need more you can sign up to a paid plan and scale based on usage, with lower per-call rates at higher tiers. You only pay for what you use, and you can cap usage to avoid unexpected charges.",
+    "Sona answers inbound calls when configured in Quo. You can use the Quo MCP to make outbound calls with Sona."
+   ],
+   "removed": [
+    "1,000 free automation credits (10 calls) included on every Quo plan",
+    "1 Call = 100 credits",
+    "10,000 (100 calls)",
+    "25,000 (250 calls)",
+    "60,000 (600 calls)",
+    "Free during beta, on every plan.",
+    "Sona starts free — you get ~10 calls a month at no cost. If you need more you can sign up to a paid plan and scale based on usage, with lower per-call rates at higher tiers. You only pay for what you use, and you can cap usage to avoid unexpected charges.",
+    "Sona currently answers only inbound calls."
+   ],
+   "volume": 1312,
+   "competitor": "quo",
+   "id": "02f5e6c478",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.quo.com/pricing",
+   "at": "2026-12-09T09:39:57.817Z",
+   "prevAt": "2026-11-04T13:34:44.118Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Copy edits on the pricing page (12 lines added, 5 lines removed)",
+   "added": [
+    "1,000 free automation credits (10 calls or 20 text conversations) included on every Quo plan",
+    "1 Call = 100 credits, 1 text conversation = 50 credits",
+    "Calls shorter than 15 seconds don't consume credits.",
+    "Overage per text conversation",
+    "A text conversation is one lead’s back-and-forth with Sona. It counts once the lead has replied at least twice.",
+    "(20 conversations)",
+    "(80 conversations)",
+    "(200 conversations)",
+    "(500 conversations)",
+    "(1200 conversations)",
+    "Also known as IVR. Greet callers with a message and let them select which team or person to connect with.",
+    "Keep monday CRM and Quo in sync with contact edits flowing both ways, and calls and texts logged to monday CRM automatically."
+   ],
+   "removed": [
+    "1,000 free automation credits (10 calls) included on every Quo plan",
+    "10,000 (100 calls)",
+    "25,000 (250 calls)",
+    "60,000 (600 calls)",
+    "Also know as IVR. Greet callers with a message and let them select which team or person to connect with."
+   ],
+   "volume": 887,
+   "competitor": "quo",
+   "id": "35bb7f8eff",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://voiceplug.ai/",
+   "at": "2026-12-09T09:39:38.297Z",
+   "prevAt": "2026-11-04T13:34:23.991Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "high",
+   "title": "New on the homepage: “How to answer restaurant reservation calls: a phone script (”, “Voice Ordering Technology Trends 2027: The Future of Restaur”, “Why Voice Ordering Looks Different in 2027”",
+   "added": [
+    "December 4, 2026 |",
+    "How to answer restaurant reservation calls: a phone script (free template)",
+    "November 30, 2026 |",
+    "Voice Ordering Technology Trends 2027: The Future of Restaurant Voice AI",
+    "November 28, 2026 |",
+    "Why Voice Ordering Looks Different in 2027"
+   ],
+   "removed": [
+    "October 27, 2026 |",
+    "AI Phone Answering for Fast Casual Restaurants: A Practical Guide for Operators",
+    "October 22, 2026 |",
+    "Best AI Phone Agent for Toast Restaurants: October 2026 Guide",
+    "October 19, 2026 |",
+    "AI Phone Answering for California Restaurants: How to Handle Every Call in 2026"
+   ],
+   "volume": 517,
+   "competitor": "voiceplug",
+   "id": "3de2f2dabe",
+   "a1": []
+  },
+  {
+   "pageId": "docs",
+   "pageType": "docs",
+   "url": "https://docs.maple.inc/",
+   "at": "2026-12-09T09:39:38.272Z",
+   "prevAt": "2026-11-09T06:26:33.748Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "high",
+   "title": "Now mentions ChatGPT, Claude",
+   "added": [
+    "ChatGPT",
+    "Claude"
+   ],
+   "competitor": "maple",
+   "id": "ec0eb859b8",
+   "a1": []
+  },
+  {
+   "pageId": "docs",
+   "pageType": "docs",
+   "url": "https://docs.maple.inc/",
+   "at": "2026-12-09T09:39:38.272Z",
+   "prevAt": "2026-11-09T06:26:33.748Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Docs",
+   "significance": "high",
+   "title": "New capability mentioned: Analytics, MCP server",
+   "added": [
+    "Analytics",
+    "MCP server"
+   ],
+   "competitor": "maple",
+   "id": "c979bccef2",
+   "a1": [
+    "a1mobile gap: Analytics, MCP server"
+   ]
+  },
+  {
+   "pageId": "docs",
+   "pageType": "docs",
+   "url": "https://docs.maple.inc/",
+   "at": "2026-12-09T09:39:38.272Z",
+   "prevAt": "2026-11-09T06:26:33.748Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Docs",
+   "significance": "high",
+   "title": "New on the docs: “What can Maple do for you?”, “Let us handle the phones”, “Get started” +1 more",
+   "added": [
+    "Search docs... Ctrl K",
+    "↑ ↓ Select ↵ Open esc Close",
+    "Contact Sales Dashboard",
+    "Copy page Copy page as Markdown for LLMs",
+    "View as Markdown Open in ChatGPT Ask questions about this page Open in Claude Ask questions about this page Open in Perplexity Ask questions about this page",
+    "Copy MCP Server URL",
+    "Connect to Cursor Install MCP Server on Cursor Connect to VS Code Install MCP Server on VS Code",
+    "Take orders over the phone and see them right away in your POS.",
+    "Answer common questions and get more customers through the door.",
+    "Handle table reservations through natural conversation via OpenTable.",
+    "Monitor call volume, order trends, and customer insights from your dashboard.",
+    "Get your Maple voice AI up and running in 15 minutes."
+   ],
+   "removed": [
+    "data-banner-state=\"visible\"",
+    "data-assistant-state=\"closed\"",
+    "data-page-mode=\"none\"",
+    "data-current-path=\"/\"",
+    "Documentation Index",
+    "Fetch the complete documentation index at: /llms.txt",
+    "Use this file to discover all available pages before exploring further.",
+    "Skip to main content",
+    "Maple Docs home page",
+    "Copy page Copy page",
+    "Take orders over the phone and see them right away in your POS. Answer common questions and get more customers through the door. Handle table reservations through natural conversation via OpenTable. Monitor call volume, order trends, and customer insights from your dashboard.",
+    "Get your Maple voice AI up and running in 15 minutes. Complete your agent setup and get ready to go live."
+   ],
+   "volume": 2146,
+   "competitor": "maple",
+   "id": "5fe31c01ac",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://maple.inc/integrations",
+   "at": "2026-12-09T09:39:37.673Z",
+   "prevAt": "2026-11-04T13:34:23.904Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Integrations page redesigned",
+   "added": [
+    "Your discount will be automatically applied when you purchase a paid plan.",
+    "Announcing our Partnership with SpotOn",
+    "Pricing Help Center",
+    "Phone orders that land in the POS you already run.",
+    "Maple answers every call, takes the order with its sizes and modifiers, and sends it to your POS and kitchen",
+    "screens. It works with Toast, Square, Clover and 13 more systems.",
+    "Get a demo Browse integrations",
+    "Phone order Taken by Maple",
+    "2 × Everything bagel Toasted, cream cheese",
+    "1 × Large iced coffee Oat milk",
+    "Pickup In 15 minutes",
+    "Sent to POS and kitchen screen"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "maple",
+   "id": "a9a7bc41ed",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-09T09:39:17.958Z",
+   "prevAt": "2026-11-04T13:34:23.910Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Product page redesigned",
+   "added": [
+    "Your discount will be automatically applied when you purchase a paid plan.",
+    "Announcing our Partnership with SpotOn",
+    "Pricing Help Center",
+    "AI phone ordering for restaurants",
+    "Maple Pro is a restaurant phone ordering system: it answers every call, takes the order with sizes and modifiers, sends it to your POS, takes payment by phone and books reservations. Maple Voice covers answering, FAQs and call transfer.",
+    "Experience Maple's Voice AI",
+    "Automated Reservations",
+    "Maple Pro supports phone reservations. Confirm your booking platform and restaurant rules before launch.",
+    "Book, change and cancel reservations with Pro",
+    "Check the date, party size and guest details in a demo",
+    "Review OpenTable setup and booking checks",
+    "24/7 Customer Inquiries"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "maple",
+   "id": "f5a6b8be41",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://maple.inc/pricing",
+   "at": "2026-12-09T09:39:17.877Z",
+   "prevAt": "2026-11-04T13:34:03.904Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Pricing page redesigned",
+   "added": [
+    "Your discount will be automatically applied when you purchase a paid plan.",
+    "Announcing our Partnership with SpotOn",
+    "Pricing Help Center",
+    "Simple, Transparent Pricing",
+    "No complicated contracts. No per-minute fees.",
+    "Just straightforward pricing that makes it easy to start.",
+    "Billed annually. Monthly billing: $150/month.",
+    "Voice & FAQ only. Perfect for restaurants who want their phone answered — not ordering or reservations.",
+    "24/7 AI phone answering",
+    "Humanlike voice AI",
+    "Hours & FAQ answers",
+    "Automated call transfer"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "maple",
+   "id": "271d052eb0",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://maple.inc/",
+   "at": "2026-12-09T09:39:17.844Z",
+   "prevAt": "2026-11-08T19:36:01.891Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Homepage redesigned",
+   "added": [
+    "Your discount will be automatically applied when you purchase a paid plan.",
+    "Announcing our Partnership with SpotOn",
+    "Pricing Help Center",
+    "AI Phone Answering",
+    "Maple's Voice AI takes orders on the phone, at the drive-thru and at the kiosk, so your staff can focus on what matters.",
+    "Get a glimpse of what Maple sounds like on your menu",
+    "Demo calls are easy",
+    "Restaurants live right now",
+    "Thousands of restaurant owners trust Maple to handle every call, every shift — without a missed order or a tired voice.",
+    "Read customer stories",
+    "“ With the amount of orders Maple has taken, I think it's beating DoorDash. ”",
+    "Jeffrey Pohlmann +"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "maple",
+   "id": "0dff63ab75",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://loman.ai/",
+   "at": "2026-12-09T09:39:17.518Z",
+   "prevAt": "2026-11-06T02:36:08.898Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Positioning",
+   "significance": "high",
+   "title": "Headline changed to “Your Restaurants 24/7 AI Phone Agent”",
+   "before": "The #1 AI Phone Answering System for Restaurants",
+   "after": "Your Restaurants 24/7 AI Phone Agent",
+   "competitor": "loman",
+   "id": "cab5598746",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://loman.ai/",
+   "at": "2026-12-09T09:39:17.518Z",
+   "prevAt": "2026-11-06T02:36:08.898Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "low",
+   "title": "Copy edits on the homepage (5 lines added, 4 lines removed)",
+   "added": [
+    "#1 Rated Restaurant Voice AI",
+    "Your Restaurants 24/7 AI Phone Agent",
+    "Loman takes orders, books reservations, and answers guest questions so your team can focus on service",
+    "placeholder=\"Enter your restaurants name\"",
+    "Top restaurant operators are saving thousands of dollars with the #1 Restaurant Voice AI"
+   ],
+   "removed": [
+    "Top Rated Restaurant Voice AI",
+    "The #1 AI Phone Answering System for Restaurants",
+    "placeholder=\"Try Loman in Your Restaurant\"",
+    "The #1 Restaurant Voice AI Trusted by Thousands of Operators"
+   ],
+   "volume": 473,
+   "competitor": "loman",
+   "id": "e9428cbbf5",
+   "a1": []
+  },
+  {
+   "pageId": "integrations",
+   "pageType": "integrations",
+   "url": "https://www.slang.ai/integrations",
+   "at": "2026-12-09T09:38:57.855Z",
+   "prevAt": "2026-10-01T17:23:01.457Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Integrations page redesigned",
+   "added": [
+    "Pricing Customer Stories",
+    "Sign In Try Slang AI",
+    "Slang AI Integrations for Restaurant Reservations and Private Events",
+    "Slang AI connects directly to the reservation and events systems restaurants already use. When a guest calls, Slang AI checks availability, books, changes or cancels the reservation in your system, logs special requests, and sends private event inquiries to your events platform, 24/7, including after hours.",
+    "Reservation integrations",
+    "Guests book, change and cancel by phone; Slang AI writes it into your reservation system and texts the confirmation.",
+    "Book, modify and cancel reservations by phone",
+    "Special requests logged to the reservation",
+    "Surfaces OpenTable Experiences to callers",
+    "Learn more about the OpenTable integration →",
+    "Live availability checked during the call",
+    "Reservations booked straight into SevenRooms"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "slang",
+   "id": "5e1728a29b",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://www.slang.ai/",
+   "at": "2026-12-09T09:38:57.401Z",
+   "prevAt": "2026-10-05T10:58:30.917Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Homepage redesigned",
+   "added": [
+    "Meet the New Slang AI Superhost",
+    "Pricing Customer Stories",
+    "Sign In Try Slang AI",
+    "AI PHONE ANSWERING AND RESERVATIONS FOR RESTAURANTS",
+    "Slang AI answers every restaurant call, books reservations and helps guests 24/7.",
+    "Superhost, the new Slang AI voice, makes every call sound like your best host.",
+    "Results restaurants report with Slang AI",
+    "staff hours saved per month",
+    "guest satisfaction, measured on every call",
+    "to set up, live in days",
+    "full-service restaurants",
+    "restaurant calls handled"
+   ],
+   "removed": [],
+   "rebuilt": true,
+   "competitor": "slang",
+   "id": "8665eb4acf",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.slang.ai/pricing",
+   "at": "2026-12-09T09:38:57.388Z",
+   "prevAt": "2026-11-04T13:34:03.764Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "New price points: $539/location",
+   "added": [
+    "$539/location"
+   ],
+   "removed": [],
+   "competitor": "slang",
+   "id": "9d852ccc50",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.slang.ai/pricing",
+   "at": "2026-12-09T09:38:57.388Z",
+   "prevAt": "2026-11-04T13:34:03.764Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "New on the pricing page: “Compare Slang AI plans”, “What each Slang AI plan includes”, “Slang AI vs other voice AI platforms” +1 more",
+   "added": [
+    "Slang AI Pricing and Plans for Restaurants",
+    "No matter your restaurant type or size, there’s a plan for you. Every plan is priced per location, with no hidden fees, and you can cancel anytime.",
+    "Compare Slang AI plans",
+    "What each Slang AI plan includes",
+    "Slang AI vs other voice AI platforms",
+    "Frequently asked questions about Slang AI pricing",
+    "Do you offer annual pricing?",
+    "Yes. Annual billing lowers Core to $379 and Premium to $539 per location per month.",
+    "Is Superhost included?",
+    "Superhost is included in Premium and Enterprise at no additional cost.",
+    "What is the difference between Core and Premium?",
+    "Core covers reservation management, text confirmations, reservation integrations, VIP routing, special requests, guest satisfaction scoring and bilingual support. Premium adds Superhost, 97 languages, custom branding, reservation cross-selling, private events capture, real-time alerts, Smart Inbox and white glove support."
+   ],
+   "removed": [
+    "Pick the plan that works for your business",
+    "No matter your restaurant type or size, there's a plan for you.",
+    "Scale with smarter routing, missed-call capture, and priority support.",
+    "A-La-Carte Products",
+    "Learn more about our features",
+    "Frequently Asked Questions"
+   ],
+   "volume": 1636,
+   "competitor": "slang",
+   "id": "0c045a70a4",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://www.slang.ai/pricing",
+   "at": "2026-12-09T09:38:57.388Z",
+   "prevAt": "2026-11-04T13:34:03.764Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Legal",
+   "added": [
+    "Legal"
+   ],
+   "competitor": "slang",
+   "id": "090968cbe6",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://www.slang.ai/product",
+   "at": "2026-12-09T09:38:57.379Z",
+   "prevAt": "2026-11-04T13:34:03.750Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Text / SMS, Unlimited minutes, Waitlist",
+   "added": [
+    "Text / SMS",
+    "Unlimited minutes",
+    "Waitlist"
+   ],
+   "competitor": "slang",
+   "id": "ea45dabb29",
+   "a1": [
+    "a1mobile gap: Waitlist"
+   ]
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://www.slang.ai/product",
+   "at": "2026-12-09T09:38:57.379Z",
+   "prevAt": "2026-11-04T13:34:03.750Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "New on the product page: “SUPERHOST”, “ANSWERING CALLS”, “RESERVATIONS” +26 more",
+   "added": [
+    "Slang AI is the voice AI platform that acts as your restaurant’s AI receptionist: it answers every inbound call, responds to guest questions, books and changes reservations and texts guests, 24/7.",
+    "Integrated with OpenTable, SevenRooms, Resy, Yelp, Tripleseat and Perfect Venue",
+    "Why Slang AI over other voice AI platforms",
+    "Integrated with the reservation and events leaders",
+    "OpenTable, SevenRooms, Resy, Yelp, Tripleseat and Perfect Venue, so bookings and leads land in the systems you already use.",
+    "Transparent pricing",
+    "What you see is what you get. No hidden fees. Cancel anytime.",
+    "Most operators are live in their first week, with onboarding specialists doing the setup.",
+    "Built on 35M+ restaurant calls",
+    "Conversation design experts turn real guest calls into pre-built prompts for the questions your guests actually ask.",
+    "Nothing for your team to train. Slang AI arrives knowing how restaurant calls go.",
+    "Spanish and 96 other languages"
+   ],
+   "removed": [
+    "Answer every inbound call, instantly respond to guest inquiries, and automatically manage reservations – 24/7.",
+    "Best-in-class integrations",
+    "Our official integrations provide a seamless end-to-end experience for guests calling your restaurant."
+   ],
+   "volume": 3622,
+   "competitor": "slang",
+   "id": "667d18f2d9",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://www.slang.ai/product",
+   "at": "2026-12-09T09:38:57.379Z",
+   "prevAt": "2026-11-04T13:34:03.750Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions Resy",
+   "added": [
+    "Resy"
+   ],
+   "competitor": "slang",
+   "id": "1dfb58a37e",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://www.slang.ai/product",
+   "at": "2026-12-09T09:38:57.379Z",
+   "prevAt": "2026-11-04T13:34:03.750Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Franchises, Legal",
+   "added": [
+    "Franchises",
+    "Legal"
+   ],
+   "competitor": "slang",
+   "id": "e46c86f03d",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://www.slang.ai/product",
+   "at": "2026-12-09T09:38:57.379Z",
+   "prevAt": "2026-11-04T13:34:03.750Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "medium",
+   "title": "New languages mentioned: Spanish",
+   "added": [
+    "Spanish"
+   ],
+   "competitor": "slang",
+   "id": "1d2f83ce8a",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-09T09:38:37.172Z",
+   "prevAt": "2026-11-07T02:23:58.888Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Copy edits on the pricing page (5 lines added, 5 lines removed)",
+   "added": [
+    "“One of the best and most appreciated task that Hostie does for us, in our small, labor conscience restaurant is answer and assist in our giving our guests the information that they need to book reservations. It literally is like having an extra person ‘working the phones’ so to speak.”",
+    "Mike Barrow, Co-Owner",
+    "Home Features For Enterprise About Hostie Integrations Pricing Referral Program Book a Demo Press",
+    "Customer Stories Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles",
+    "NEW Missed Connections: The State of the Restaurant Guest in 2026 2026 Restaurant Guest Report Read the report Read it →"
+   ],
+   "removed": [
+    "“Hostie allows our team to stay off the phone while still handling common guest questions and reservation-related calls, such as cancellations or party size changes. It has improved over time, now collecting large party inquiries and syncing them directly with Perfect Venue instead of relying on guests to fill out forms. The integration was seamless, and the Hostie team has been consistently involved, ensuring the AI delivers accurate information and supports our team effectively.”",
+    "Michelle Mah, Director of Ops",
+    "Slanted Door Group",
+    "Home Features For Enterprise About us Integrations Pricing Book a demo Press",
+    "Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles"
+   ],
+   "volume": 1385,
+   "competitor": "hostie",
+   "id": "fd01f95ba7",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-09T09:38:37.172Z",
+   "prevAt": "2026-11-07T02:23:58.888Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: Carrier / phone line",
+   "removed": [
+    "Carrier / phone line"
+   ],
+   "competitor": "hostie",
+   "id": "3a221e02d1",
+   "a1": []
+  },
+  {
+   "pageId": "features",
+   "pageType": "product",
+   "url": "https://hostie.ai/features",
+   "at": "2026-12-09T09:38:37.135Z",
+   "prevAt": "2026-11-04T13:33:43.285Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "low",
+   "title": "Copy edits on the product page (3 lines added, 2 lines removed)",
+   "added": [
+    "Home Features For Enterprise About Hostie Integrations Pricing Referral Program Book a Demo Press",
+    "Customer Stories Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles",
+    "NEW Missed Connections: The State of the Restaurant Guest in 2026 2026 Restaurant Guest Report Read the report Read it →"
+   ],
+   "removed": [
+    "Home Features For Enterprise About us Integrations Pricing Book a demo Press",
+    "Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles"
+   ],
+   "volume": 544,
+   "competitor": "hostie",
+   "id": "4a64020661",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://hostie.ai/",
+   "at": "2026-12-09T09:38:37.123Z",
+   "prevAt": "2026-11-07T02:23:59.036Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "Copy edits on the homepage (5 lines added, 5 lines removed)",
+   "added": [
+    "“Speaking with Hostie and with Randall, we felt the connection that we thought would work in terms of personality fit. They're local and they were able to answer all of our questions.”",
+    "Chris Tan, Operations Manager",
+    "Home Features For Enterprise About Hostie Integrations Pricing Referral Program Book a Demo Press",
+    "Customer Stories Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles",
+    "NEW Missed Connections: The State of the Restaurant Guest in 2026 2026 Restaurant Guest Report Read the report Read it →"
+   ],
+   "removed": [
+    "\"Joining Hostie was one of the smarter moves our business made in 2024. From the onboarding process, to the support several weeks in, we were able to roll out our AI Voice system seamlessly. Hostie has allowed our guests to get more real time answers to their questions, while eliminating the need to have someone stationed at a phone during service.\"",
+    "Amanda Flores, Director of Ops",
+    "Flour + Water Hospitality Group",
+    "Home Features For Enterprise About us Integrations Pricing Book a demo Press",
+    "Blog Compare to PolyAI Compare to Slang Compare to SoundHound Reviews on G2 ROI Calculator Careers Resources Articles"
+   ],
+   "volume": 1169,
+   "competitor": "hostie",
+   "id": "3ef5771dc5",
+   "a1": []
+  },
   {
    "pageId": "home",
    "pageType": "homepage",
