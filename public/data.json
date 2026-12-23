@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T16:27:14.386Z",
+ "generatedAt": "2026-12-23T16:34:26.477Z",
  "hosting": "github",
  "checkEveryMin": 5,
  "repoUrl": "https://github.com/VisheshV5/a1-competitor-tracker",
@@ -74,10 +74,10 @@
      "versions": 3,
      "firstSeen": "2026-10-01T17:23:01.457Z",
      "lastChanged": "2026-12-09T09:38:37.791Z",
-     "lastChecked": "2026-12-23T16:27:09.625Z",
+     "lastChecked": "2026-12-23T16:34:00.880Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:09.625Z",
+      "checkedAt": "2026-12-23T16:34:00.880Z",
       "blocks": 85,
       "changed": false
      }
@@ -98,14 +98,15 @@
    "startingPrice": null,
    "facts": {
     "prices": [],
-    "integrations": [],
+    "integrations": [
+     "WhatsApp"
+    ],
     "industries": [
      "Enterprise",
      "Hotels",
      "Restaurants"
     ],
     "capabilities": [
-     "24/7 answering",
      "Analytics",
      "Bookings & reservations",
      "Carrier / phone line",
@@ -114,39 +115,42 @@
      "Shared inbox / team",
      "Takeout & ordering",
      "Text / SMS",
-     "Transcripts"
+     "Transcripts",
+     "Web chat widget"
     ],
-    "languages": []
+    "languages": [
+     "Spanish"
+    ]
    },
    "pages": [
     {
      "id": "home",
      "type": "homepage",
      "url": "https://hostie.ai/",
-     "versions": 70,
+     "versions": 71,
      "firstSeen": "2025-10-15T06:05:54.000Z",
-     "lastChanged": "2026-12-22T20:20:41.140Z",
-     "lastChecked": "2026-12-23T16:27:09.747Z",
+     "lastChanged": "2026-12-23T16:34:21.878Z",
+     "lastChecked": "2026-12-23T16:34:01.018Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:09.747Z",
+      "checkedAt": "2026-12-23T16:34:01.018Z",
       "blocks": 63,
-      "changed": false
+      "changed": true
      }
     },
     {
      "id": "pricing",
      "type": "pricing",
      "url": "https://hostie.ai/pricing",
-     "versions": 395,
+     "versions": 396,
      "firstSeen": "2025-10-12T10:40:19.000Z",
-     "lastChanged": "2026-12-22T20:27:01.526Z",
-     "lastChecked": "2026-12-23T16:27:09.751Z",
+     "lastChanged": "2026-12-23T16:34:21.885Z",
+     "lastChecked": "2026-12-23T16:34:01.022Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:09.751Z",
+      "checkedAt": "2026-12-23T16:34:01.022Z",
       "blocks": 93,
-      "changed": false
+      "changed": true
      }
     },
     {
@@ -156,10 +160,10 @@
      "versions": 9,
      "firstSeen": "2025-10-12T10:59:58.000Z",
      "lastChanged": "2026-12-09T17:20:00.339Z",
-     "lastChecked": "2026-12-23T16:27:09.763Z",
+     "lastChecked": "2026-12-23T16:34:01.035Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:09.763Z",
+      "checkedAt": "2026-12-23T16:34:01.035Z",
       "blocks": 70,
       "changed": false
      }
@@ -170,7 +174,8 @@
     "Multilingual",
     "Private events",
     "Shared inbox / team",
-    "Transcripts"
+    "Transcripts",
+    "Web chat widget"
    ]
   },
   {
@@ -231,10 +236,10 @@
      "versions": 12,
      "firstSeen": "2025-10-06T04:52:44.000Z",
      "lastChanged": "2026-12-09T09:38:57.401Z",
-     "lastChecked": "2026-12-23T16:27:09.996Z",
+     "lastChecked": "2026-12-23T16:34:01.739Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:09.996Z",
+      "checkedAt": "2026-12-23T16:34:01.739Z",
       "blocks": 158,
       "changed": false
      }
@@ -246,10 +251,10 @@
      "versions": 11,
      "firstSeen": "2025-10-06T03:33:47.000Z",
      "lastChanged": "2026-12-18T16:30:44.575Z",
-     "lastChecked": "2026-12-23T16:27:10.003Z",
+     "lastChecked": "2026-12-23T16:34:01.867Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.003Z",
+      "checkedAt": "2026-12-23T16:34:01.867Z",
       "blocks": 166,
       "changed": false
      }
@@ -261,10 +266,10 @@
      "versions": 11,
      "firstSeen": "2025-10-05T20:32:52.000Z",
      "lastChanged": "2026-12-09T09:38:57.379Z",
-     "lastChecked": "2026-12-23T16:27:10.041Z",
+     "lastChecked": "2026-12-23T16:34:01.946Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.041Z",
+      "checkedAt": "2026-12-23T16:34:01.946Z",
       "blocks": 101,
       "changed": false
      }
@@ -276,10 +281,10 @@
      "versions": 4,
      "firstSeen": "2026-04-21T06:32:34.000Z",
      "lastChanged": "2026-12-09T09:38:57.855Z",
-     "lastChecked": "2026-12-23T16:27:10.202Z",
+     "lastChecked": "2026-12-23T16:34:01.954Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.202Z",
+      "checkedAt": "2026-12-23T16:34:01.954Z",
       "blocks": 73,
       "changed": false
      }
@@ -350,10 +355,10 @@
      "versions": 12,
      "firstSeen": "2025-10-10T15:50:29.000Z",
      "lastChanged": "2026-12-09T09:39:17.518Z",
-     "lastChecked": "2026-12-23T16:27:10.210Z",
+     "lastChecked": "2026-12-23T16:34:01.985Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.210Z",
+      "checkedAt": "2026-12-23T16:34:01.985Z",
       "blocks": 119,
       "changed": false
      }
@@ -365,10 +370,10 @@
      "versions": 8,
      "firstSeen": "2025-10-18T19:45:46.000Z",
      "lastChanged": "2026-10-02T16:44:33.854Z",
-     "lastChecked": "2026-12-23T16:27:10.215Z",
+     "lastChecked": "2026-12-23T16:34:02.003Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.215Z",
+      "checkedAt": "2026-12-23T16:34:02.003Z",
       "blocks": 50,
       "changed": false
      }
@@ -414,7 +419,6 @@
      "Shift4",
      "SpotOn",
      "Square",
-     "Stripe",
      "Toast"
     ],
     "industries": [
@@ -437,6 +441,7 @@
      "MCP server",
      "Multilingual",
      "Number porting",
+     "Payments",
      "Public API",
      "Quotes & estimates",
      "Takeout & ordering",
@@ -447,6 +452,7 @@
     "languages": [
      "Chinese",
      "Hindi",
+     "Korean",
      "Spanish"
     ]
    },
@@ -458,10 +464,10 @@
      "versions": 43,
      "firstSeen": "2025-11-15T07:30:13.000Z",
      "lastChanged": "2026-12-17T21:34:50.380Z",
-     "lastChecked": "2026-12-23T16:27:10.239Z",
+     "lastChecked": "2026-12-23T16:34:02.068Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.239Z",
+      "checkedAt": "2026-12-23T16:34:02.068Z",
       "blocks": 225,
       "changed": false
      }
@@ -470,30 +476,30 @@
      "id": "pricing",
      "type": "pricing",
      "url": "https://maple.inc/pricing",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-12-20T09:53:58.000Z",
-     "lastChanged": "2026-12-14T21:44:35.662Z",
-     "lastChecked": "2026-12-23T16:27:10.304Z",
+     "lastChanged": "2026-12-23T16:34:22.458Z",
+     "lastChecked": "2026-12-23T16:34:02.074Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.304Z",
+      "checkedAt": "2026-12-23T16:34:02.074Z",
       "blocks": 197,
-      "changed": false
+      "changed": true
      }
     },
     {
      "id": "product",
      "type": "product",
      "url": "https://maple.inc/product",
-     "versions": 9,
+     "versions": 10,
      "firstSeen": "2025-12-24T09:11:59.000Z",
-     "lastChanged": "2026-12-14T21:44:35.537Z",
-     "lastChecked": "2026-12-23T16:27:10.308Z",
+     "lastChanged": "2026-12-23T16:34:22.501Z",
+     "lastChecked": "2026-12-23T16:34:02.338Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.308Z",
-      "blocks": 177,
-      "changed": false
+      "checkedAt": "2026-12-23T16:34:02.338Z",
+      "blocks": 185,
+      "changed": true
      }
     },
     {
@@ -503,10 +509,10 @@
      "versions": 7,
      "firstSeen": "2025-12-20T08:27:32.000Z",
      "lastChanged": "2026-12-13T03:06:58.252Z",
-     "lastChecked": "2026-12-23T16:27:10.323Z",
+     "lastChecked": "2026-12-23T16:34:21.881Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.323Z",
+      "checkedAt": "2026-12-23T16:34:21.881Z",
       "blocks": 168,
       "changed": false
      }
@@ -518,10 +524,10 @@
      "versions": 7,
      "firstSeen": "2025-12-19T08:24:44.000Z",
      "lastChanged": "2026-12-09T09:39:38.272Z",
-     "lastChecked": "2026-12-23T16:27:10.421Z",
+     "lastChecked": "2026-12-23T16:34:21.898Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.421Z",
+      "checkedAt": "2026-12-23T16:34:21.898Z",
       "blocks": 37,
       "changed": false
      }
@@ -534,6 +540,7 @@
     "Custom / cloned voice",
     "MCP server",
     "Multilingual",
+    "Payments",
     "Public API",
     "Upselling"
    ]
@@ -582,10 +589,10 @@
      "versions": 36,
      "firstSeen": "2025-10-16T08:58:34.000Z",
      "lastChanged": "2026-12-23T06:58:49.193Z",
-     "lastChecked": "2026-12-23T16:27:10.442Z",
+     "lastChecked": "2026-12-23T16:34:21.968Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.442Z",
+      "checkedAt": "2026-12-23T16:34:21.968Z",
       "blocks": 241,
       "changed": false
      }
@@ -688,10 +695,10 @@
      "versions": 20,
      "firstSeen": "2025-10-16T04:09:05.000Z",
      "lastChanged": "2026-12-10T20:07:02.224Z",
-     "lastChecked": "2026-12-23T16:27:10.457Z",
+     "lastChecked": "2026-12-23T16:34:22.026Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.457Z",
+      "checkedAt": "2026-12-23T16:34:22.026Z",
       "blocks": 116,
       "changed": false
      }
@@ -703,10 +710,10 @@
      "versions": 18,
      "firstSeen": "2025-10-29T09:01:28.000Z",
      "lastChanged": "2026-12-17T17:15:50.060Z",
-     "lastChecked": "2026-12-23T16:27:10.601Z",
+     "lastChecked": "2026-12-23T16:34:22.161Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.601Z",
+      "checkedAt": "2026-12-23T16:34:22.161Z",
       "blocks": 304,
       "changed": false
      }
@@ -718,10 +725,10 @@
      "versions": 17,
      "firstSeen": "2025-10-26T06:39:44.000Z",
      "lastChanged": "2026-12-17T17:12:23.972Z",
-     "lastChecked": "2026-12-23T16:27:10.613Z",
+     "lastChecked": "2026-12-23T16:34:22.221Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.613Z",
+      "checkedAt": "2026-12-23T16:34:22.221Z",
       "blocks": 170,
       "changed": false
      }
@@ -733,10 +740,10 @@
      "versions": 16,
      "firstSeen": "2025-10-29T05:48:07.000Z",
      "lastChanged": "2026-12-14T14:33:23.132Z",
-     "lastChecked": "2026-12-23T16:27:10.621Z",
+     "lastChecked": "2026-12-23T16:34:22.260Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.621Z",
+      "checkedAt": "2026-12-23T16:34:22.260Z",
       "blocks": 138,
       "changed": false
      }
@@ -857,10 +864,10 @@
      "versions": 17,
      "firstSeen": "2025-10-14T07:43:36.000Z",
      "lastChanged": "2026-12-15T19:02:20.261Z",
-     "lastChecked": "2026-12-23T16:27:10.709Z",
+     "lastChecked": "2026-12-23T16:34:22.337Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.709Z",
+      "checkedAt": "2026-12-23T16:34:22.337Z",
       "blocks": 172,
       "changed": false
      }
@@ -872,10 +879,10 @@
      "versions": 108,
      "firstSeen": "2025-11-16T04:16:47.000Z",
      "lastChanged": "2026-12-23T01:14:50.852Z",
-     "lastChecked": "2026-12-23T16:27:10.722Z",
+     "lastChecked": "2026-12-23T16:34:22.459Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.722Z",
+      "checkedAt": "2026-12-23T16:34:22.459Z",
       "blocks": 152,
       "changed": false
      }
@@ -887,10 +894,10 @@
      "versions": 4,
      "firstSeen": "2026-08-25T21:54:12.000Z",
      "lastChanged": "2026-12-09T09:40:18.542Z",
-     "lastChecked": "2026-12-23T16:27:10.741Z",
+     "lastChecked": "2026-12-23T16:34:22.472Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.741Z",
+      "checkedAt": "2026-12-23T16:34:22.472Z",
       "blocks": 182,
       "changed": false
      }
@@ -902,10 +909,10 @@
      "versions": 13,
      "firstSeen": "2025-10-03T14:06:39.000Z",
      "lastChanged": "2026-12-18T13:20:51.316Z",
-     "lastChecked": "2026-12-23T16:27:10.831Z",
+     "lastChecked": "2026-12-23T16:34:22.502Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.831Z",
+      "checkedAt": "2026-12-23T16:34:22.502Z",
       "blocks": 214,
       "changed": false
      }
@@ -917,10 +924,10 @@
      "versions": 7,
      "firstSeen": "2026-01-26T18:39:33.000Z",
      "lastChanged": "2026-12-09T09:40:19.875Z",
-     "lastChecked": "2026-12-23T16:27:10.965Z",
+     "lastChecked": "2026-12-23T16:34:22.731Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:10.965Z",
+      "checkedAt": "2026-12-23T16:34:22.731Z",
       "blocks": 449,
       "changed": false
      }
@@ -1036,10 +1043,10 @@
      "versions": 274,
      "firstSeen": "2025-11-15T09:24:13.000Z",
      "lastChanged": "2026-12-23T14:01:04.413Z",
-     "lastChecked": "2026-12-23T16:27:11.239Z",
+     "lastChecked": "2026-12-23T16:34:22.823Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.239Z",
+      "checkedAt": "2026-12-23T16:34:22.823Z",
       "blocks": 233,
       "changed": false
      }
@@ -1051,10 +1058,10 @@
      "versions": 6,
      "firstSeen": "2026-09-29T16:01:47.000Z",
      "lastChanged": "2026-12-21T13:57:08.820Z",
-     "lastChecked": "2026-12-23T16:27:11.267Z",
+     "lastChecked": "2026-12-23T16:34:22.898Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.267Z",
+      "checkedAt": "2026-12-23T16:34:22.898Z",
       "blocks": 192,
       "changed": false
      }
@@ -1066,10 +1073,10 @@
      "versions": 10,
      "firstSeen": "2025-11-15T15:54:47.000Z",
      "lastChanged": "2026-12-09T12:57:59.313Z",
-     "lastChecked": "2026-12-23T16:27:11.509Z",
+     "lastChecked": "2026-12-23T16:34:23.222Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.509Z",
+      "checkedAt": "2026-12-23T16:34:23.222Z",
       "blocks": 68,
       "changed": false
      }
@@ -1153,10 +1160,10 @@
      "versions": 9,
      "firstSeen": "2025-10-27T19:14:09.000Z",
      "lastChanged": "2026-12-09T09:40:40.446Z",
-     "lastChecked": "2026-12-23T16:27:11.531Z",
+     "lastChecked": "2026-12-23T16:34:23.248Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.531Z",
+      "checkedAt": "2026-12-23T16:34:23.248Z",
       "blocks": 188,
       "changed": false
      }
@@ -1168,10 +1175,10 @@
      "versions": 8,
      "firstSeen": "2025-10-10T06:17:42.000Z",
      "lastChanged": "2026-11-04T13:35:45.289Z",
-     "lastChecked": "2026-12-23T16:27:11.593Z",
+     "lastChecked": "2026-12-23T16:34:23.295Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.593Z",
+      "checkedAt": "2026-12-23T16:34:23.295Z",
       "blocks": 62,
       "changed": false
      }
@@ -1251,10 +1258,10 @@
      "versions": 12,
      "firstSeen": "2025-10-07T22:27:47.000Z",
      "lastChanged": "2026-12-11T08:27:58.138Z",
-     "lastChecked": "2026-12-23T16:27:11.672Z",
+     "lastChecked": "2026-12-23T16:34:23.430Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.672Z",
+      "checkedAt": "2026-12-23T16:34:23.430Z",
       "blocks": 268,
       "changed": false
      }
@@ -1266,10 +1273,10 @@
      "versions": 9,
      "firstSeen": "2025-10-07T21:08:57.000Z",
      "lastChanged": "2026-12-11T08:27:58.159Z",
-     "lastChecked": "2026-12-23T16:27:11.682Z",
+     "lastChecked": "2026-12-23T16:34:23.496Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.682Z",
+      "checkedAt": "2026-12-23T16:34:23.496Z",
       "blocks": 149,
       "changed": false
      }
@@ -1386,10 +1393,10 @@
      "versions": 16,
      "firstSeen": "2025-10-14T13:39:38.000Z",
      "lastChanged": "2026-12-11T23:29:05.888Z",
-     "lastChecked": "2026-12-23T16:27:11.895Z",
+     "lastChecked": "2026-12-23T16:34:23.617Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.895Z",
+      "checkedAt": "2026-12-23T16:34:23.617Z",
       "blocks": 241,
       "changed": false
      }
@@ -1401,10 +1408,10 @@
      "versions": 10,
      "firstSeen": "2025-10-11T08:04:47.000Z",
      "lastChanged": "2026-12-11T23:29:06.223Z",
-     "lastChecked": "2026-12-23T16:27:11.954Z",
+     "lastChecked": "2026-12-23T16:34:23.629Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.954Z",
+      "checkedAt": "2026-12-23T16:34:23.629Z",
       "blocks": 283,
       "changed": false
      }
@@ -1416,10 +1423,10 @@
      "versions": 8,
      "firstSeen": "2025-12-09T19:38:13.000Z",
      "lastChanged": "2026-12-11T23:29:06.368Z",
-     "lastChecked": "2026-12-23T16:27:11.962Z",
+     "lastChecked": "2026-12-23T16:34:23.634Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:11.962Z",
+      "checkedAt": "2026-12-23T16:34:23.634Z",
       "blocks": 161,
       "changed": false
      }
@@ -1533,10 +1540,10 @@
      "versions": 16,
      "firstSeen": "2025-10-31T14:17:48.000Z",
      "lastChanged": "2026-12-23T03:39:36.931Z",
-     "lastChecked": "2026-12-23T16:27:12.105Z",
+     "lastChecked": "2026-12-23T16:34:23.644Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.105Z",
+      "checkedAt": "2026-12-23T16:34:23.644Z",
       "blocks": 206,
       "changed": false
      }
@@ -1548,10 +1555,10 @@
      "versions": 11,
      "firstSeen": "2025-10-26T10:00:40.000Z",
      "lastChanged": "2026-12-17T04:03:00.537Z",
-     "lastChecked": "2026-12-23T16:27:12.140Z",
+     "lastChecked": "2026-12-23T16:34:23.847Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.140Z",
+      "checkedAt": "2026-12-23T16:34:23.847Z",
       "blocks": 102,
       "changed": false
      }
@@ -1563,10 +1570,10 @@
      "versions": 11,
      "firstSeen": "2025-10-15T04:40:53.000Z",
      "lastChanged": "2026-12-17T04:03:00.467Z",
-     "lastChecked": "2026-12-23T16:27:12.151Z",
+     "lastChecked": "2026-12-23T16:34:23.854Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.151Z",
+      "checkedAt": "2026-12-23T16:34:23.854Z",
       "blocks": 141,
       "changed": false
      }
@@ -1578,10 +1585,10 @@
      "versions": 8,
      "firstSeen": "2025-12-25T09:01:16.000Z",
      "lastChanged": "2026-12-17T04:03:00.796Z",
-     "lastChecked": "2026-12-23T16:27:12.221Z",
+     "lastChecked": "2026-12-23T16:34:23.864Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.221Z",
+      "checkedAt": "2026-12-23T16:34:23.864Z",
       "blocks": 71,
       "changed": false
      }
@@ -1691,10 +1698,10 @@
      "versions": 12,
      "firstSeen": "2025-10-19T20:56:16.000Z",
      "lastChanged": "2026-12-10T17:26:32.210Z",
-     "lastChecked": "2026-12-23T16:27:12.227Z",
+     "lastChecked": "2026-12-23T16:34:23.878Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.227Z",
+      "checkedAt": "2026-12-23T16:34:23.878Z",
       "blocks": 165,
       "changed": false
      }
@@ -1706,10 +1713,10 @@
      "versions": 10,
      "firstSeen": "2025-11-07T06:44:30.000Z",
      "lastChanged": "2026-12-10T17:26:32.267Z",
-     "lastChecked": "2026-12-23T16:27:12.244Z",
+     "lastChecked": "2026-12-23T16:34:23.910Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.244Z",
+      "checkedAt": "2026-12-23T16:34:23.910Z",
       "blocks": 141,
       "changed": false
      }
@@ -1721,10 +1728,10 @@
      "versions": 6,
      "firstSeen": "2025-10-12T18:39:52.000Z",
      "lastChanged": "2026-12-09T09:41:39.431Z",
-     "lastChecked": "2026-12-23T16:27:12.256Z",
+     "lastChecked": "2026-12-23T16:34:23.917Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.256Z",
+      "checkedAt": "2026-12-23T16:34:23.917Z",
       "blocks": 33,
       "changed": false
      }
@@ -1736,10 +1743,10 @@
      "versions": 4,
      "firstSeen": "2025-10-12T17:00:49.000Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-12-23T16:27:12.273Z",
+     "lastChecked": "2026-12-23T16:34:23.986Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.273Z",
+      "checkedAt": "2026-12-23T16:34:23.986Z",
       "blocks": 16,
       "changed": false
      }
@@ -1751,10 +1758,10 @@
      "versions": 5,
      "firstSeen": "2026-03-14T02:26:21.000Z",
      "lastChanged": "2026-12-09T09:41:39.634Z",
-     "lastChecked": "2026-12-23T16:27:12.347Z",
+     "lastChecked": "2026-12-23T16:34:23.995Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.347Z",
+      "checkedAt": "2026-12-23T16:34:23.995Z",
       "blocks": 343,
       "changed": false
      }
@@ -1766,10 +1773,10 @@
      "versions": 1,
      "firstSeen": "2026-10-01T17:23:01.457Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-12-23T16:27:12.364Z",
+     "lastChecked": "2026-12-23T16:34:24.000Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.364Z",
+      "checkedAt": "2026-12-23T16:34:24.000Z",
       "blocks": 18,
       "changed": false
      }
@@ -1854,10 +1861,10 @@
      "versions": 15,
      "firstSeen": "2025-10-17T04:26:40.000Z",
      "lastChanged": "2026-12-18T15:01:10.594Z",
-     "lastChecked": "2026-12-23T16:27:12.366Z",
+     "lastChecked": "2026-12-23T16:34:24.017Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.366Z",
+      "checkedAt": "2026-12-23T16:34:24.017Z",
       "blocks": 253,
       "changed": false
      }
@@ -1869,10 +1876,10 @@
      "versions": 8,
      "firstSeen": "2025-10-10T03:04:17.000Z",
      "lastChanged": "2026-12-17T16:00:04.397Z",
-     "lastChecked": "2026-12-23T16:27:12.376Z",
+     "lastChecked": "2026-12-23T16:34:24.043Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-23T16:27:12.376Z",
+      "checkedAt": "2026-12-23T16:34:24.043Z",
       "blocks": 72,
       "changed": false
      }
@@ -1895,6 +1902,336 @@
   }
  ],
  "events": [
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-23T16:34:22.501Z",
+   "prevAt": "2026-12-14T21:44:35.537Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Payments",
+   "added": [
+    "Payments"
+   ],
+   "competitor": "maple",
+   "id": "27dae40c3c",
+   "a1": [
+    "a1mobile gap: Payments"
+   ]
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-23T16:34:22.501Z",
+   "prevAt": "2026-12-14T21:44:35.537Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "high",
+   "title": "New on the product page: “They pay by text”, “How do callers pay for a phone order?”, “What happens when an item is sold out?” +2 more",
+   "added": [
+    "Maple Pro is a restaurant phone ordering system: it answers every call, takes the order with sizes and modifiers, texts a payment link, sends the ticket to your POS and books reservations. Maple Voice covers answering, FAQs and call transfer.",
+    "Maple Pro books tables on the same number that takes your orders.",
+    "Books, moves and cancels when a guest calls",
+    "Writes into OpenTable or Maple’s own booking book",
+    "See AI phone reservations",
+    "Maple answers the questions that tie up your phone, and passes callers to your staff when they ask.",
+    "Answers hours, location and menu questions, day or night",
+    "Callers can ask for a person at any point",
+    "If staff don’t pick up, Maple offers to take a note",
+    "Maple takes the whole order from your POS menu, so your staff don’t retype it.",
+    "Asks for required choices and offers a swap for sold-out items",
+    "Texts the caller a secure payment link"
+   ],
+   "removed": [
+    "Maple Pro is a restaurant phone ordering system: it answers every call, takes the order with sizes and modifiers, sends it to your POS, takes payment by phone and books reservations. Maple Voice covers answering, FAQs and call transfer.",
+    "Maple Pro supports phone reservations. Confirm your booking platform and restaurant rules before launch.",
+    "Book, change and cancel reservations with Pro",
+    "Check the date, party size and guest details in a demo",
+    "Review OpenTable setup and booking checks",
+    "Maple Voice answers common restaurant questions. Set the information callers need and the requests your staff should handle.",
+    "Answer hours, location and FAQ questions",
+    "24/7 answering with Maple Voice and Pro",
+    "Test staff transfer and requests that need a person",
+    "Bring your own menu to a Pro demo. Compare the order the caller confirms with what staff receive.",
+    "Test required choices, modifiers and unavailable items",
+    "Confirm payment flow, pickup details and the final ticket"
+   ],
+   "volume": 4293,
+   "competitor": "maple",
+   "id": "e9927cb29d",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-23T16:34:22.501Z",
+   "prevAt": "2026-12-14T21:44:35.537Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "New price points: $350/mo",
+   "added": [
+    "$350/mo"
+   ],
+   "removed": [],
+   "competitor": "maple",
+   "id": "ad1d83a306",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-23T16:34:22.501Z",
+   "prevAt": "2026-12-14T21:44:35.537Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Industry",
+   "significance": "medium",
+   "title": "New verticals in copy: Catering",
+   "added": [
+    "Catering"
+   ],
+   "competitor": "maple",
+   "id": "5445c4280d",
+   "a1": []
+  },
+  {
+   "pageId": "product",
+   "pageType": "product",
+   "url": "https://maple.inc/product",
+   "at": "2026-12-23T16:34:22.501Z",
+   "prevAt": "2026-12-14T21:44:35.537Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "medium",
+   "title": "New languages mentioned: Korean",
+   "added": [
+    "Korean"
+   ],
+   "competitor": "maple",
+   "id": "4c37afb148",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://maple.inc/pricing",
+   "at": "2026-12-23T16:34:22.458Z",
+   "prevAt": "2026-12-14T21:44:35.662Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Payments",
+   "added": [
+    "Payments"
+   ],
+   "competitor": "maple",
+   "id": "d7947451be",
+   "a1": [
+    "a1mobile gap: Payments"
+   ]
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://maple.inc/pricing",
+   "at": "2026-12-23T16:34:22.458Z",
+   "prevAt": "2026-12-14T21:44:35.662Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "medium",
+   "title": "New on the pricing page: “How do callers pay for a phone order?”",
+   "added": [
+    "Secure payment links by text",
+    "Maple Voice answers the phone 24/7, answers questions about hours and the menu, and transfers calls to staff. Maple Pro does all of that and also takes phone orders into your POS, books reservations, texts payment links and sends order confirmations.",
+    "How do callers pay for a phone order?",
+    "On Maple Pro, callers can pay by card through a secure link Maple texts them. Restaurants with voice payments enabled can also transfer callers to a secure payment line. You can offer payment at pickup if your POS accepts unpaid orders. Square, Smile, SpotOn and Qu require payment before the order goes to the POS."
+   ],
+   "removed": [
+    "Secure payment over the phone",
+    "Maple Voice answers the phone 24/7, answers questions about hours and the menu, and transfers calls to staff. Maple Pro does all of that and also takes phone orders into your POS, books reservations, takes card payment over the phone and texts an order confirmation.",
+    "Can callers pay by card on the phone?",
+    "Yes, on Maple Pro. Maple takes secure card payment over the phone and texts the caller an order confirmation. Depending on your POS, the payment runs through Stripe or through your POS’s own payment service. Ask which applies to yours in your demo."
+   ],
+   "volume": 1210,
+   "competitor": "maple",
+   "id": "59147076d3",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://maple.inc/pricing",
+   "at": "2026-12-23T16:34:22.458Z",
+   "prevAt": "2026-12-14T21:44:35.662Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "low",
+   "title": "No longer mentions Stripe",
+   "removed": [
+    "Stripe"
+   ],
+   "competitor": "maple",
+   "id": "fd8882579c",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-23T16:34:21.885Z",
+   "prevAt": "2026-12-22T20:27:01.526Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "high",
+   "title": "New capability mentioned: Private events, Web chat widget",
+   "added": [
+    "Private events",
+    "Web chat widget"
+   ],
+   "competitor": "hostie",
+   "id": "c7675be18d",
+   "a1": [
+    "a1mobile gap: Private events, Web chat widget"
+   ]
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-23T16:34:21.885Z",
+   "prevAt": "2026-12-22T20:27:01.526Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Pricing",
+   "significance": "high",
+   "title": "Major rewrite of the pricing page",
+   "added": [
+    "For restaurants looking to answer every call, respond to questions, and stay connected across channels.",
+    "All communication channels",
+    "AI-powered phone answering, two-way texting, guest email, web chat, and WhatsApp",
+    "English and Spanish",
+    "Conversations in English and Spanish",
+    "For restaurants looking to grow revenue through reservations, private events, and personalized service.",
+    "Everything in Essentials, plus:",
+    "Reservation integrations",
+    "Guest personalization",
+    "Personalized service for every guest",
+    "Guest sentiment insights",
+    "See how guests feel about every conversation"
+   ],
+   "removed": [
+    "For walk‑in restaurants that need reliable answering and quick guest follow‑ups.",
+    "Guests can view menus, book reservations, and place takeout orders",
+    "Standard customization",
+    "Prompts for your most important questions",
+    "Alert staff with real-time revenue and guest updates, reply to guests directly through text",
+    "For full-service restaurants with reservations and takeout that need communication in one place.",
+    "Everything in Essentials, plus advanced tools for full-service restaurants:",
+    "Full reservation integrations",
+    "Premium customization",
+    "Prompts to handle 85%+ of guest inquiries",
+    "Unlimited data access and always-on support",
+    "For full-service restaurants that need guest outreach and reservations in one place"
+   ],
+   "volume": 2717,
+   "competitor": "hostie",
+   "id": "4dde590816",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-23T16:34:21.885Z",
+   "prevAt": "2026-12-22T20:27:01.526Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Integration",
+   "significance": "medium",
+   "title": "Now mentions WhatsApp",
+   "added": [
+    "WhatsApp"
+   ],
+   "competitor": "hostie",
+   "id": "19246c491f",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-23T16:34:21.885Z",
+   "prevAt": "2026-12-22T20:27:01.526Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "medium",
+   "title": "New languages mentioned: Spanish",
+   "added": [
+    "Spanish"
+   ],
+   "competitor": "hostie",
+   "id": "1e153309e8",
+   "a1": []
+  },
+  {
+   "pageId": "pricing",
+   "pageType": "pricing",
+   "url": "https://hostie.ai/pricing",
+   "at": "2026-12-23T16:34:21.885Z",
+   "prevAt": "2026-12-22T20:27:01.526Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Feature",
+   "significance": "low",
+   "title": "Capability no longer mentioned: 24/7 answering",
+   "removed": [
+    "24/7 answering"
+   ],
+   "competitor": "hostie",
+   "id": "07dcad1725",
+   "a1": []
+  },
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://hostie.ai/",
+   "at": "2026-12-23T16:34:21.878Z",
+   "prevAt": "2026-12-22T20:20:41.140Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Copy edits on the homepage (3 lines added, 3 lines removed)",
+   "added": [
+    "“Fewer people walk in frustrated and the host gets to spend more time with people who are stoked to be here. People are getting quicker responses from AI, and that makes them more open to the technology.”",
+    "Amanda Flores, Director of Ops",
+    "Flour + Water Hospitality Group"
+   ],
+   "removed": [
+    "\"Like many restaurants today, we’re working with leaner teams who are juggling more than ever–while guests still expect the same level of attention and hospitality, understandably so. That’s why we need smarter tools that help us stay connected and efficient, without compromising on the quality of service.\"",
+    "Michelle Mah, Director of Ops",
+    "Slanted Door Group"
+   ],
+   "volume": 620,
+   "competitor": "hostie",
+   "id": "b5ccb0c8cc",
+   "a1": []
+  },
   {
    "pageId": "home",
    "pageType": "homepage",
