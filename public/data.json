@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T08:28:56.726Z",
+ "generatedAt": "2026-12-30T08:35:31.087Z",
  "hosting": "github",
  "checkEveryMin": 5,
  "repoUrl": "https://github.com/VisheshV5/a1-competitor-tracker",
@@ -78,10 +78,10 @@
      "versions": 10,
      "firstSeen": "2026-10-01T17:23:01.457Z",
      "lastChanged": "2026-12-29T09:00:48.115Z",
-     "lastChecked": "2026-12-30T08:28:52.477Z",
+     "lastChecked": "2026-12-30T08:35:07.667Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.477Z",
+      "checkedAt": "2026-12-30T08:35:07.667Z",
       "blocks": 120,
       "changed": false
      }
@@ -131,15 +131,15 @@
      "id": "home",
      "type": "homepage",
      "url": "https://hostie.ai/",
-     "versions": 106,
+     "versions": 107,
      "firstSeen": "2025-10-15T06:05:54.000Z",
-     "lastChanged": "2026-12-30T08:11:59.211Z",
-     "lastChecked": "2026-12-30T08:28:52.503Z",
+     "lastChanged": "2026-12-30T08:35:28.015Z",
+     "lastChecked": "2026-12-30T08:35:07.708Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.503Z",
-      "blocks": 63,
-      "changed": false
+      "checkedAt": "2026-12-30T08:35:07.708Z",
+      "blocks": 62,
+      "changed": true
      }
     },
     {
@@ -149,10 +149,10 @@
      "versions": 403,
      "firstSeen": "2025-10-12T10:40:19.000Z",
      "lastChanged": "2026-12-29T20:52:04.586Z",
-     "lastChecked": "2026-12-30T08:28:52.507Z",
+     "lastChecked": "2026-12-30T08:35:07.715Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.507Z",
+      "checkedAt": "2026-12-30T08:35:07.715Z",
       "blocks": 93,
       "changed": false
      }
@@ -164,10 +164,10 @@
      "versions": 9,
      "firstSeen": "2025-10-12T10:59:58.000Z",
      "lastChanged": "2026-12-09T17:20:00.339Z",
-     "lastChecked": "2026-12-30T08:28:52.518Z",
+     "lastChecked": "2026-12-30T08:35:07.731Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.518Z",
+      "checkedAt": "2026-12-30T08:35:07.731Z",
       "blocks": 70,
       "changed": false
      }
@@ -240,10 +240,10 @@
      "versions": 12,
      "firstSeen": "2025-10-06T04:52:44.000Z",
      "lastChanged": "2026-12-09T09:38:57.401Z",
-     "lastChecked": "2026-12-30T08:28:52.680Z",
+     "lastChecked": "2026-12-30T08:35:07.903Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.680Z",
+      "checkedAt": "2026-12-30T08:35:07.903Z",
       "blocks": 158,
       "changed": false
      }
@@ -255,10 +255,10 @@
      "versions": 11,
      "firstSeen": "2025-10-06T03:33:47.000Z",
      "lastChanged": "2026-12-18T16:30:44.575Z",
-     "lastChecked": "2026-12-30T08:28:52.740Z",
+     "lastChecked": "2026-12-30T08:35:07.928Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.740Z",
+      "checkedAt": "2026-12-30T08:35:07.928Z",
       "blocks": 166,
       "changed": false
      }
@@ -270,10 +270,10 @@
      "versions": 11,
      "firstSeen": "2025-10-05T20:32:52.000Z",
      "lastChanged": "2026-12-09T09:38:57.379Z",
-     "lastChecked": "2026-12-30T08:28:52.751Z",
+     "lastChecked": "2026-12-30T08:35:08.008Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.751Z",
+      "checkedAt": "2026-12-30T08:35:08.008Z",
       "blocks": 101,
       "changed": false
      }
@@ -285,10 +285,10 @@
      "versions": 4,
      "firstSeen": "2026-04-21T06:32:34.000Z",
      "lastChanged": "2026-12-09T09:38:57.855Z",
-     "lastChecked": "2026-12-30T08:28:52.819Z",
+     "lastChecked": "2026-12-30T08:35:08.023Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.819Z",
+      "checkedAt": "2026-12-30T08:35:08.023Z",
       "blocks": 73,
       "changed": false
      }
@@ -359,10 +359,10 @@
      "versions": 12,
      "firstSeen": "2025-10-10T15:50:29.000Z",
      "lastChanged": "2026-12-09T09:39:17.518Z",
-     "lastChecked": "2026-12-30T08:28:52.827Z",
+     "lastChecked": "2026-12-30T08:35:08.037Z",
      "status": {
       "ok": false,
-      "checkedAt": "2026-12-30T08:28:52.827Z",
+      "checkedAt": "2026-12-30T08:35:08.037Z",
       "blocks": 119,
       "changed": false,
       "error": "HTTP 403"
@@ -375,10 +375,10 @@
      "versions": 8,
      "firstSeen": "2025-10-18T19:45:46.000Z",
      "lastChanged": "2026-10-02T16:44:33.854Z",
-     "lastChecked": "2026-12-30T08:28:52.842Z",
+     "lastChecked": "2026-12-30T08:35:08.056Z",
      "status": {
       "ok": false,
-      "checkedAt": "2026-12-30T08:28:52.842Z",
+      "checkedAt": "2026-12-30T08:35:08.056Z",
       "blocks": 50,
       "changed": false,
       "error": "HTTP 403"
@@ -471,10 +471,10 @@
      "versions": 47,
      "firstSeen": "2025-11-15T07:30:13.000Z",
      "lastChanged": "2026-12-27T14:09:57.036Z",
-     "lastChecked": "2026-12-30T08:28:52.927Z",
+     "lastChecked": "2026-12-30T08:35:08.119Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.927Z",
+      "checkedAt": "2026-12-30T08:35:08.119Z",
       "blocks": 225,
       "changed": false
      }
@@ -486,10 +486,10 @@
      "versions": 11,
      "firstSeen": "2025-12-20T09:53:58.000Z",
      "lastChanged": "2026-12-27T06:58:17.708Z",
-     "lastChecked": "2026-12-30T08:28:52.937Z",
+     "lastChecked": "2026-12-30T08:35:08.123Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.937Z",
+      "checkedAt": "2026-12-30T08:35:08.123Z",
       "blocks": 197,
       "changed": false
      }
@@ -501,10 +501,10 @@
      "versions": 11,
      "firstSeen": "2025-12-24T09:11:59.000Z",
      "lastChanged": "2026-12-27T06:58:17.612Z",
-     "lastChecked": "2026-12-30T08:28:52.938Z",
+     "lastChecked": "2026-12-30T08:35:08.362Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:52.938Z",
+      "checkedAt": "2026-12-30T08:35:08.362Z",
       "blocks": 185,
       "changed": false
      }
@@ -516,10 +516,10 @@
      "versions": 8,
      "firstSeen": "2025-12-20T08:27:32.000Z",
      "lastChanged": "2026-12-27T06:58:17.551Z",
-     "lastChecked": "2026-12-30T08:28:53.038Z",
+     "lastChecked": "2026-12-30T08:35:08.379Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.038Z",
+      "checkedAt": "2026-12-30T08:35:08.379Z",
       "blocks": 168,
       "changed": false
      }
@@ -531,10 +531,10 @@
      "versions": 7,
      "firstSeen": "2025-12-19T08:24:44.000Z",
      "lastChanged": "2026-12-09T09:39:38.272Z",
-     "lastChecked": "2026-12-30T08:28:53.082Z",
+     "lastChecked": "2026-12-30T08:35:08.388Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.082Z",
+      "checkedAt": "2026-12-30T08:35:08.388Z",
       "blocks": 37,
       "changed": false
      }
@@ -597,10 +597,10 @@
      "versions": 43,
      "firstSeen": "2025-10-16T08:58:34.000Z",
      "lastChanged": "2026-12-25T05:56:02.758Z",
-     "lastChecked": "2026-12-30T08:28:53.157Z",
+     "lastChecked": "2026-12-30T08:35:08.425Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.157Z",
+      "checkedAt": "2026-12-30T08:35:08.425Z",
       "blocks": 241,
       "changed": false
      }
@@ -703,10 +703,10 @@
      "versions": 20,
      "firstSeen": "2025-10-16T04:09:05.000Z",
      "lastChanged": "2026-12-10T20:07:02.224Z",
-     "lastChecked": "2026-12-30T08:28:53.163Z",
+     "lastChecked": "2026-12-30T08:35:08.446Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.163Z",
+      "checkedAt": "2026-12-30T08:35:08.446Z",
       "blocks": 116,
       "changed": false
      }
@@ -718,10 +718,10 @@
      "versions": 18,
      "firstSeen": "2025-10-29T09:01:28.000Z",
      "lastChanged": "2026-12-17T17:15:50.060Z",
-     "lastChecked": "2026-12-30T08:28:53.215Z",
+     "lastChecked": "2026-12-30T08:35:08.578Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.215Z",
+      "checkedAt": "2026-12-30T08:35:08.578Z",
       "blocks": 304,
       "changed": false
      }
@@ -733,10 +733,10 @@
      "versions": 17,
      "firstSeen": "2025-10-26T06:39:44.000Z",
      "lastChanged": "2026-12-17T17:12:23.972Z",
-     "lastChecked": "2026-12-30T08:28:53.229Z",
+     "lastChecked": "2026-12-30T08:35:08.627Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.229Z",
+      "checkedAt": "2026-12-30T08:35:08.627Z",
       "blocks": 170,
       "changed": false
      }
@@ -748,10 +748,10 @@
      "versions": 16,
      "firstSeen": "2025-10-29T05:48:07.000Z",
      "lastChanged": "2026-12-14T14:33:23.132Z",
-     "lastChecked": "2026-12-30T08:28:53.278Z",
+     "lastChecked": "2026-12-30T08:35:08.663Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.278Z",
+      "checkedAt": "2026-12-30T08:35:08.663Z",
       "blocks": 138,
       "changed": false
      }
@@ -880,10 +880,10 @@
      "versions": 17,
      "firstSeen": "2025-10-14T07:43:36.000Z",
      "lastChanged": "2026-12-15T19:02:20.261Z",
-     "lastChecked": "2026-12-30T08:28:53.292Z",
+     "lastChecked": "2026-12-30T08:35:08.678Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.292Z",
+      "checkedAt": "2026-12-30T08:35:08.678Z",
       "blocks": 172,
       "changed": false
      }
@@ -895,10 +895,10 @@
      "versions": 127,
      "firstSeen": "2025-11-16T04:16:47.000Z",
      "lastChanged": "2026-12-28T22:39:45.430Z",
-     "lastChecked": "2026-12-30T08:28:53.354Z",
+     "lastChecked": "2026-12-30T08:35:08.732Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.354Z",
+      "checkedAt": "2026-12-30T08:35:08.732Z",
       "blocks": 145,
       "changed": false
      }
@@ -910,10 +910,10 @@
      "versions": 4,
      "firstSeen": "2026-08-25T21:54:12.000Z",
      "lastChanged": "2026-12-09T09:40:18.542Z",
-     "lastChecked": "2026-12-30T08:28:53.393Z",
+     "lastChecked": "2026-12-30T08:35:08.856Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.393Z",
+      "checkedAt": "2026-12-30T08:35:08.856Z",
       "blocks": 182,
       "changed": false
      }
@@ -925,10 +925,10 @@
      "versions": 13,
      "firstSeen": "2025-10-03T14:06:39.000Z",
      "lastChanged": "2026-12-18T13:20:51.316Z",
-     "lastChecked": "2026-12-30T08:28:53.407Z",
+     "lastChecked": "2026-12-30T08:35:09.018Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.407Z",
+      "checkedAt": "2026-12-30T08:35:09.018Z",
       "blocks": 214,
       "changed": false
      }
@@ -940,10 +940,10 @@
      "versions": 7,
      "firstSeen": "2026-01-26T18:39:33.000Z",
      "lastChanged": "2026-12-09T09:40:19.875Z",
-     "lastChecked": "2026-12-30T08:28:53.630Z",
+     "lastChecked": "2026-12-30T08:35:09.119Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.630Z",
+      "checkedAt": "2026-12-30T08:35:09.119Z",
       "blocks": 449,
       "changed": false
      }
@@ -1059,10 +1059,10 @@
      "versions": 338,
      "firstSeen": "2025-11-15T09:24:13.000Z",
      "lastChanged": "2026-12-29T22:14:19.877Z",
-     "lastChecked": "2026-12-30T08:28:53.644Z",
+     "lastChecked": "2026-12-30T08:35:09.137Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.644Z",
+      "checkedAt": "2026-12-30T08:35:09.137Z",
       "blocks": 233,
       "changed": false
      }
@@ -1074,10 +1074,10 @@
      "versions": 6,
      "firstSeen": "2026-09-29T16:01:47.000Z",
      "lastChanged": "2026-12-21T13:57:08.820Z",
-     "lastChecked": "2026-12-30T08:28:53.667Z",
+     "lastChecked": "2026-12-30T08:35:09.168Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.667Z",
+      "checkedAt": "2026-12-30T08:35:09.168Z",
       "blocks": 192,
       "changed": false
      }
@@ -1089,10 +1089,10 @@
      "versions": 10,
      "firstSeen": "2025-11-15T15:54:47.000Z",
      "lastChanged": "2026-12-09T12:57:59.313Z",
-     "lastChecked": "2026-12-30T08:28:53.674Z",
+     "lastChecked": "2026-12-30T08:35:09.276Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.674Z",
+      "checkedAt": "2026-12-30T08:35:09.276Z",
       "blocks": 68,
       "changed": false
      }
@@ -1176,10 +1176,10 @@
      "versions": 9,
      "firstSeen": "2025-10-27T19:14:09.000Z",
      "lastChanged": "2026-12-09T09:40:40.446Z",
-     "lastChecked": "2026-12-30T08:28:53.745Z",
+     "lastChecked": "2026-12-30T08:35:09.387Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.745Z",
+      "checkedAt": "2026-12-30T08:35:09.387Z",
       "blocks": 188,
       "changed": false
      }
@@ -1191,10 +1191,10 @@
      "versions": 8,
      "firstSeen": "2025-10-10T06:17:42.000Z",
      "lastChanged": "2026-11-04T13:35:45.289Z",
-     "lastChecked": "2026-12-30T08:28:53.884Z",
+     "lastChecked": "2026-12-30T08:35:09.413Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.884Z",
+      "checkedAt": "2026-12-30T08:35:09.413Z",
       "blocks": 62,
       "changed": false
      }
@@ -1274,10 +1274,10 @@
      "versions": 12,
      "firstSeen": "2025-10-07T22:27:47.000Z",
      "lastChanged": "2026-12-11T08:27:58.138Z",
-     "lastChecked": "2026-12-30T08:28:53.917Z",
+     "lastChecked": "2026-12-30T08:35:09.532Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:53.917Z",
+      "checkedAt": "2026-12-30T08:35:09.532Z",
       "blocks": 268,
       "changed": false
      }
@@ -1289,10 +1289,10 @@
      "versions": 9,
      "firstSeen": "2025-10-07T21:08:57.000Z",
      "lastChanged": "2026-12-11T08:27:58.159Z",
-     "lastChecked": "2026-12-30T08:28:54.013Z",
+     "lastChecked": "2026-12-30T08:35:09.724Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.013Z",
+      "checkedAt": "2026-12-30T08:35:09.724Z",
       "blocks": 149,
       "changed": false
      }
@@ -1409,10 +1409,10 @@
      "versions": 16,
      "firstSeen": "2025-10-14T13:39:38.000Z",
      "lastChanged": "2026-12-11T23:29:05.888Z",
-     "lastChecked": "2026-12-30T08:28:54.099Z",
+     "lastChecked": "2026-12-30T08:35:09.795Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.099Z",
+      "checkedAt": "2026-12-30T08:35:09.795Z",
       "blocks": 241,
       "changed": false
      }
@@ -1424,10 +1424,10 @@
      "versions": 10,
      "firstSeen": "2025-10-11T08:04:47.000Z",
      "lastChanged": "2026-12-11T23:29:06.223Z",
-     "lastChecked": "2026-12-30T08:28:54.199Z",
+     "lastChecked": "2026-12-30T08:35:09.803Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.199Z",
+      "checkedAt": "2026-12-30T08:35:09.803Z",
       "blocks": 283,
       "changed": false
      }
@@ -1439,10 +1439,10 @@
      "versions": 8,
      "firstSeen": "2025-12-09T19:38:13.000Z",
      "lastChanged": "2026-12-11T23:29:06.368Z",
-     "lastChecked": "2026-12-30T08:28:54.204Z",
+     "lastChecked": "2026-12-30T08:35:09.807Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.204Z",
+      "checkedAt": "2026-12-30T08:35:09.807Z",
       "blocks": 161,
       "changed": false
      }
@@ -1557,10 +1557,10 @@
      "versions": 17,
      "firstSeen": "2025-10-31T14:17:48.000Z",
      "lastChanged": "2026-12-23T21:01:10.532Z",
-     "lastChecked": "2026-12-30T08:28:54.214Z",
+     "lastChecked": "2026-12-30T08:35:09.997Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.214Z",
+      "checkedAt": "2026-12-30T08:35:09.997Z",
       "blocks": 209,
       "changed": false
      }
@@ -1572,10 +1572,10 @@
      "versions": 11,
      "firstSeen": "2025-10-26T10:00:40.000Z",
      "lastChanged": "2026-12-17T04:03:00.537Z",
-     "lastChecked": "2026-12-30T08:28:54.380Z",
+     "lastChecked": "2026-12-30T08:35:10.012Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.380Z",
+      "checkedAt": "2026-12-30T08:35:10.012Z",
       "blocks": 102,
       "changed": false
      }
@@ -1587,10 +1587,10 @@
      "versions": 11,
      "firstSeen": "2025-10-15T04:40:53.000Z",
      "lastChanged": "2026-12-17T04:03:00.467Z",
-     "lastChecked": "2026-12-30T08:28:54.404Z",
+     "lastChecked": "2026-12-30T08:35:10.092Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.404Z",
+      "checkedAt": "2026-12-30T08:35:10.092Z",
       "blocks": 141,
       "changed": false
      }
@@ -1602,10 +1602,10 @@
      "versions": 8,
      "firstSeen": "2025-12-25T09:01:16.000Z",
      "lastChanged": "2026-12-17T04:03:00.796Z",
-     "lastChecked": "2026-12-30T08:28:54.430Z",
+     "lastChecked": "2026-12-30T08:35:10.102Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.430Z",
+      "checkedAt": "2026-12-30T08:35:10.102Z",
       "blocks": 71,
       "changed": false
      }
@@ -1715,10 +1715,10 @@
      "versions": 12,
      "firstSeen": "2025-10-19T20:56:16.000Z",
      "lastChanged": "2026-12-10T17:26:32.210Z",
-     "lastChecked": "2026-12-30T08:28:54.436Z",
+     "lastChecked": "2026-12-30T08:35:10.131Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.436Z",
+      "checkedAt": "2026-12-30T08:35:10.131Z",
       "blocks": 165,
       "changed": false
      }
@@ -1730,10 +1730,10 @@
      "versions": 11,
      "firstSeen": "2025-11-07T06:44:30.000Z",
      "lastChanged": "2026-12-29T15:54:51.170Z",
-     "lastChecked": "2026-12-30T08:28:54.440Z",
+     "lastChecked": "2026-12-30T08:35:10.136Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.440Z",
+      "checkedAt": "2026-12-30T08:35:10.136Z",
       "blocks": 142,
       "changed": false
      }
@@ -1745,10 +1745,10 @@
      "versions": 7,
      "firstSeen": "2025-10-12T18:39:52.000Z",
      "lastChanged": "2026-12-29T15:54:51.104Z",
-     "lastChecked": "2026-12-30T08:28:54.478Z",
+     "lastChecked": "2026-12-30T08:35:10.254Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.478Z",
+      "checkedAt": "2026-12-30T08:35:10.254Z",
       "blocks": 35,
       "changed": false
      }
@@ -1760,10 +1760,10 @@
      "versions": 4,
      "firstSeen": "2025-10-12T17:00:49.000Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-12-30T08:28:54.504Z",
+     "lastChecked": "2026-12-30T08:35:10.268Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.504Z",
+      "checkedAt": "2026-12-30T08:35:10.268Z",
       "blocks": 16,
       "changed": false
      }
@@ -1775,10 +1775,10 @@
      "versions": 6,
      "firstSeen": "2026-03-14T02:26:21.000Z",
      "lastChanged": "2026-12-29T15:54:51.185Z",
-     "lastChecked": "2026-12-30T08:28:54.575Z",
+     "lastChecked": "2026-12-30T08:35:10.276Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.575Z",
+      "checkedAt": "2026-12-30T08:35:10.276Z",
       "blocks": 349,
       "changed": false
      }
@@ -1790,10 +1790,10 @@
      "versions": 1,
      "firstSeen": "2026-10-01T17:23:01.457Z",
      "lastChanged": "2026-10-01T17:23:01.457Z",
-     "lastChecked": "2026-12-30T08:28:54.581Z",
+     "lastChecked": "2026-12-30T08:35:10.313Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.581Z",
+      "checkedAt": "2026-12-30T08:35:10.313Z",
       "blocks": 18,
       "changed": false
      }
@@ -1878,10 +1878,10 @@
      "versions": 18,
      "firstSeen": "2025-10-17T04:26:40.000Z",
      "lastChanged": "2026-12-29T17:46:42.633Z",
-     "lastChecked": "2026-12-30T08:28:54.587Z",
+     "lastChecked": "2026-12-30T08:35:10.317Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.587Z",
+      "checkedAt": "2026-12-30T08:35:10.317Z",
       "blocks": 265,
       "changed": false
      }
@@ -1893,10 +1893,10 @@
      "versions": 10,
      "firstSeen": "2025-10-10T03:04:17.000Z",
      "lastChanged": "2026-12-29T17:46:42.613Z",
-     "lastChecked": "2026-12-30T08:28:54.605Z",
+     "lastChecked": "2026-12-30T08:35:10.344Z",
      "status": {
       "ok": true,
-      "checkedAt": "2026-12-30T08:28:54.605Z",
+      "checkedAt": "2026-12-30T08:35:10.344Z",
       "blocks": 73,
       "changed": false
      }
@@ -1919,6 +1919,30 @@
   }
  ],
  "events": [
+  {
+   "pageId": "home",
+   "pageType": "homepage",
+   "url": "https://hostie.ai/",
+   "at": "2026-12-30T08:35:28.015Z",
+   "prevAt": "2026-12-30T08:11:59.211Z",
+   "source": "live",
+   "prevSource": "live",
+   "category": "Messaging",
+   "significance": "medium",
+   "title": "Copy edits on the homepage (2 lines added, 2 lines removed)",
+   "added": [
+    "\"Before it had to be me and two other people doing that work and now I can really focus my staff on the hospitality...And because I can get back to people quicker, and because my response time is faster, we book more events, we have more sales, and we have more guests coming in the door.\"",
+    "Andrea Boyd, Director of Ops"
+   ],
+   "removed": [
+    "“One of the best and most appreciated task that Hostie does for us, in our small, labor conscience restaurant is answer and assist in our giving our guests the information that they need to book reservations. It literally is like having an extra person ‘working the phones’ so to speak.”",
+    "Mike Barrow, Co-Owner"
+   ],
+   "volume": 625,
+   "competitor": "hostie",
+   "id": "16ad90cee6",
+   "a1": []
+  },
   {
    "pageId": "home",
    "pageType": "homepage",
