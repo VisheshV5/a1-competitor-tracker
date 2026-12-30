@@ -1,285 +1,285 @@
 {
  "hostie/features": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.097Z",
+  "checkedAt": "2026-12-30T04:07:22.096Z",
   "blocks": 70,
   "changed": false
  },
  "a1mobile/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.040Z",
+  "checkedAt": "2026-12-30T04:07:21.888Z",
   "blocks": 120,
   "changed": false
  },
  "hostie/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.078Z",
+  "checkedAt": "2026-12-30T04:07:22.072Z",
   "blocks": 63,
   "changed": false
  },
  "slang/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.259Z",
+  "checkedAt": "2026-12-30T04:07:22.410Z",
   "blocks": 166,
   "changed": false
  },
  "hostie/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.083Z",
+  "checkedAt": "2026-12-30T04:07:22.079Z",
   "blocks": 93,
   "changed": false
  },
  "slang/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.207Z",
+  "checkedAt": "2026-12-30T04:07:22.388Z",
   "blocks": 158,
   "changed": false
  },
  "slang/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.290Z",
+  "checkedAt": "2026-12-30T04:07:22.547Z",
   "blocks": 73,
   "changed": false
  },
  "slang/product": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.262Z",
+  "checkedAt": "2026-12-30T04:07:22.417Z",
   "blocks": 101,
   "changed": false
  },
  "loman/pricing": {
   "ok": false,
-  "checkedAt": "2026-12-30T04:01:47.325Z",
+  "checkedAt": "2026-12-30T04:07:22.564Z",
   "blocks": 50,
   "changed": false,
   "error": "HTTP 403"
  },
  "loman/home": {
   "ok": false,
-  "checkedAt": "2026-12-30T04:01:47.318Z",
+  "checkedAt": "2026-12-30T04:07:22.556Z",
   "blocks": 119,
   "changed": false,
   "error": "HTTP 403"
  },
  "maple/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.447Z",
+  "checkedAt": "2026-12-30T04:07:22.588Z",
   "blocks": 197,
   "changed": false
  },
  "maple/product": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.455Z",
+  "checkedAt": "2026-12-30T04:07:22.656Z",
   "blocks": 185,
   "changed": false
  },
  "maple/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.526Z",
+  "checkedAt": "2026-12-30T04:07:22.666Z",
   "blocks": 168,
   "changed": false
  },
  "maple/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.328Z",
+  "checkedAt": "2026-12-30T04:07:22.574Z",
   "blocks": 225,
   "changed": false
  },
  "voiceplug/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.662Z",
+  "checkedAt": "2026-12-30T04:07:22.730Z",
   "blocks": 241,
   "changed": false
  },
  "quo/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.708Z",
+  "checkedAt": "2026-12-30T04:07:22.860Z",
   "blocks": 304,
   "changed": false
  },
  "quo/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.680Z",
+  "checkedAt": "2026-12-30T04:07:22.804Z",
   "blocks": 116,
   "changed": false
  },
  "quo/sona": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.740Z",
+  "checkedAt": "2026-12-30T04:07:22.872Z",
   "blocks": 170,
   "changed": false
  },
  "maple/docs": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.607Z",
+  "checkedAt": "2026-12-30T04:07:22.718Z",
   "blocks": 37,
   "changed": false
  },
  "quo/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.783Z",
+  "checkedAt": "2026-12-30T04:07:22.926Z",
   "blocks": 138,
   "changed": false
  },
  "allo/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.810Z",
+  "checkedAt": "2026-12-30T04:07:22.954Z",
   "blocks": 172,
   "changed": false
  },
  "allo/receptionist": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.848Z",
+  "checkedAt": "2026-12-30T04:07:23.045Z",
   "blocks": 182,
   "changed": false
  },
  "allo/changelog": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.992Z",
+  "checkedAt": "2026-12-30T04:07:23.253Z",
   "blocks": 449,
   "changed": false
  },
  "allo/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.921Z",
+  "checkedAt": "2026-12-30T04:07:23.056Z",
   "blocks": 214,
   "changed": false
  },
  "beside/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.041Z",
+  "checkedAt": "2026-12-30T04:07:23.304Z",
   "blocks": 192,
   "changed": false
  },
  "beside/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.001Z",
+  "checkedAt": "2026-12-30T04:07:23.265Z",
   "blocks": 233,
   "changed": false
  },
  "beside/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.075Z",
+  "checkedAt": "2026-12-30T04:07:23.350Z",
   "blocks": 68,
   "changed": false
  },
  "goodcall/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.123Z",
+  "checkedAt": "2026-12-30T04:07:23.449Z",
   "blocks": 188,
   "changed": false
  },
  "goodcall/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.186Z",
+  "checkedAt": "2026-12-30T04:07:23.459Z",
   "blocks": 62,
   "changed": false
  },
  "allo/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:47.829Z",
+  "checkedAt": "2026-12-30T04:07:22.994Z",
   "blocks": 145,
   "changed": false
  },
  "rosie/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.212Z",
+  "checkedAt": "2026-12-30T04:07:23.749Z",
   "blocks": 149,
   "changed": false
  },
  "frontdesk/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.332Z",
+  "checkedAt": "2026-12-30T04:07:23.770Z",
   "blocks": 241,
   "changed": false
  },
  "frontdesk/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.346Z",
+  "checkedAt": "2026-12-30T04:07:23.788Z",
   "blocks": 283,
   "changed": false
  },
  "rosie/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.201Z",
+  "checkedAt": "2026-12-30T04:07:23.465Z",
   "blocks": 268,
   "changed": false
  },
  "smith/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.394Z",
+  "checkedAt": "2026-12-30T04:07:23.860Z",
   "blocks": 209,
   "changed": false
  },
  "smith/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.587Z",
+  "checkedAt": "2026-12-30T04:07:24.002Z",
   "blocks": 71,
   "changed": false
  },
  "smith/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.564Z",
+  "checkedAt": "2026-12-30T04:07:23.978Z",
   "blocks": 102,
   "changed": false
  },
  "smith/ai": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.571Z",
+  "checkedAt": "2026-12-30T04:07:23.988Z",
   "blocks": 141,
   "changed": false
  },
  "upfirst/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.624Z",
+  "checkedAt": "2026-12-30T04:07:24.031Z",
   "blocks": 142,
   "changed": false
  },
  "upfirst/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.595Z",
+  "checkedAt": "2026-12-30T04:07:24.025Z",
   "blocks": 165,
   "changed": false
  },
  "upfirst/features": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.638Z",
+  "checkedAt": "2026-12-30T04:07:24.038Z",
   "blocks": 35,
   "changed": false
  },
  "upfirst/integrations": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.686Z",
+  "checkedAt": "2026-12-30T04:07:24.128Z",
   "blocks": 16,
   "changed": false
  },
  "upfirst/changelog": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.931Z",
+  "checkedAt": "2026-12-30T04:07:24.219Z",
   "blocks": 349,
   "changed": false
  },
  "upfirst/docs": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:49.109Z",
+  "checkedAt": "2026-12-30T04:07:24.224Z",
   "blocks": 18,
   "changed": false
  },
  "newo/home": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:49.129Z",
+  "checkedAt": "2026-12-30T04:07:24.271Z",
   "blocks": 265,
   "changed": false
  },
  "newo/pricing": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:49.218Z",
+  "checkedAt": "2026-12-30T04:07:24.422Z",
   "blocks": 73,
   "changed": false
  },
  "frontdesk/features": {
   "ok": true,
-  "checkedAt": "2026-12-30T04:01:48.390Z",
+  "checkedAt": "2026-12-30T04:07:23.811Z",
   "blocks": 161,
   "changed": false
  }
